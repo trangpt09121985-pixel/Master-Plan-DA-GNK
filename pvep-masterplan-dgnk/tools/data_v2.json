@@ -1,0 +1,2526 @@
+{
+ "meta": {
+  "tieuDe": "Master Plan Điện gió ngoài khơi",
+  "donVi": "Ban Phát triển và Kinh doanh Sản phẩm mới – Tổng Công ty Thăm dò Khai thác Dầu khí (PVEP)",
+  "phienBan": "v2.0",
+  "ngayCapNhat": "2026-11-27",
+  "nguon": [
+   "Slide PVN “Các giai đoạn phát triển 1 dự án ĐGNK” – Kế hoạch triển khai ĐGNK",
+   "QĐ 138/QĐ-BNNMT ngày 14/01/2026 giao khu vực biển khảo sát Nam Trung Bộ 1 cho Petrovietnam",
+   "Văn bản 2895/TDKT-PTKD ngày 13/11/2026 của PVEP đề xuất Petrovietnam giao nhiệm vụ",
+   "Master Plan phát triển dự án ĐGNK Nam Trung Bộ 1 – PVEP (23/11/2026)",
+   "Master_Plan_chung_DGNK_PVEP.xlsx (T0 = 01/01/2027) và Dự thảo Master Plan 2027"
+  ]
+ },
+ "vanBan": {
+  "LDL": {
+   "ten": "Luật Điện lực số 61/2024/QH15",
+   "ngay": "30/11/2024; hiệu lực 01/02/2025",
+   "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Law-61-2024-QH15-on-electricity-640104.aspx",
+   "anchor": true,
+   "nhom": "Luật"
+  },
+  "NQ253": {
+   "ten": "Nghị quyết 253/2025/QH15 – cơ chế phát triển năng lượng 2026–2030",
+   "ngay": "11/12/2025; hiệu lực 01/3/2026",
+   "url": "https://vbpl.vn/TW/Lists/vbpq/Attachments/186009/Nq%20253.docx",
+   "anchor": false,
+   "nhom": "Nghị quyết",
+   "note": "Tệp .docx trên Cơ sở dữ liệu quốc gia về VBPL"
+  },
+  "ND58": {
+   "ten": "Nghị định 58/2025/NĐ-CP – phát triển điện NLTT, NL mới",
+   "ngay": "03/3/2025",
+   "url": "https://thuvienphapluat.vn/documents/law.aspx?id=E%3DpNMk9EWTTm",
+   "anchor": true,
+   "nhom": "Nghị định",
+   "note": "Sửa đổi bởi NĐ 243/2026/NĐ-CP"
+  },
+  "ND243": {
+   "ten": "Nghị định 243/2026/NĐ-CP sửa đổi NĐ 57/2025 và NĐ 58/2025",
+   "ngay": "26/6/2026",
+   "url": "https://moit.gov.vn/van-ban-phap-luat/nghi-dinh-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-57-2025-nd-cp-ngay-03-thang-3-nam-2025-cua-chinh-phu-quy-dinh-co-.html",
+   "anchor": false,
+   "nhom": "Nghị định"
+  },
+  "ND272": {
+   "ten": "Nghị định 272/2026/NĐ-CP hướng dẫn NQ 253/2025/QH15",
+   "ngay": "04/7/2026; hiệu lực đến 31/12/2030",
+   "url": "https://thuviennhadat.vn/van-ban-phap-luat-viet-nam/nghi-dinh-272-2026-nd-cp-huong-dan-nghi-quyet-253-2025-qh15-phat-trien-nang-luong-quoc-gia-713481.html",
+   "anchor": false,
+   "nhom": "Nghị định"
+  },
+  "QD768": {
+   "ten": "Quyết định 768/QĐ-TTg – Điều chỉnh Quy hoạch điện VIII",
+   "ngay": "15/4/2025",
+   "url": "https://thuvienphapluat.vn/phap-luat-nha-dat/tai-quy-hoach-dien-8-dieu-chinh-pdf-moi-nhat-2338.html",
+   "anchor": false,
+   "nhom": "Quy hoạch"
+  },
+  "TT79": {
+   "ten": "Thông tư 79/2025/TT-BNNMT – giao DNNN 100% vốn khảo sát ĐGNK",
+   "ngay": "31/12/2025; hiệu lực 15/02/2026 – 01/3/2027",
+   "url": "https://pbgdpl.cantho.gov.vn/thong-tu-so-792025tt-bnnmt-quy-dinh-chi-tiet-trinh-tu-thu-tuc-giao-doanh-nghiep-do-nha-nuoc-nam-giu-100-von-dieu-le-thuc-hien-khao-sat-du-an-dien-gio-ngoai-khoi-truoc-khi-lua-chon-nha-dau-tu",
+   "anchor": false,
+   "nhom": "Thông tư",
+   "note": "Hết hiệu lực 01/3/2027; văn bản thay thế <CẦN_XÁC_MINH>"
+  },
+  "ND11": {
+   "ten": "Nghị định 11/2021/NĐ-CP – giao khu vực biển",
+   "ngay": "10/02/2021",
+   "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Nghi-dinh-11-2021-ND-CP-giao-khu-vuc-bien-nhat-dinh-cho-to-chuc-khai-thac-su-dung-tai-nguyen-bien-465099.aspx",
+   "anchor": true,
+   "nhom": "Nghị định",
+   "note": "Sửa đổi bởi NĐ 65/2025/NĐ-CP"
+  },
+  "ND65": {
+   "ten": "Nghị định 65/2025/NĐ-CP sửa đổi NĐ 40/2016 và NĐ 11/2021",
+   "ngay": "12/3/2025",
+   "url": "https://thuvienphapluat.vn/van-ban/tai-nguyen-moi-truong/nghi-dinh-65-2025-nd-cp-sua-doi-nghi-dinh-40-2016-nd-cp-huong-dan-luat-tai-nguyen-647463.aspx",
+   "anchor": true,
+   "nhom": "Nghị định"
+  },
+  "LBIEN": {
+   "ten": "Luật Tài nguyên, môi trường biển và hải đảo 2015",
+   "ngay": "25/6/2015",
+   "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-tai-nguyen-moi-truong-bien-va-hai-dao-2015-282375.aspx",
+   "anchor": true,
+   "nhom": "Luật"
+  },
+  "LDT": {
+   "ten": "Luật Đầu tư số 143/2025/QH15",
+   "ngay": "11/12/2025; hiệu lực 01/3/2026",
+   "url": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-2025-so-143-2025-QH15-681550.aspx",
+   "anchor": true,
+   "nhom": "Luật"
+  },
+  "LBVMT": {
+   "ten": "Luật Bảo vệ môi trường số 72/2020/QH14 (sửa đổi bởi Luật 146/2025/QH15)",
+   "ngay": "17/11/2020",
+   "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Law-72-2020-QH14-on-Environmental-Protection-463512.aspx",
+   "anchor": true,
+   "nhom": "Luật"
+  },
+  "ND61": {
+   "ten": "Nghị định 61/2025/NĐ-CP – giấy phép hoạt động điện lực",
+   "ngay": "2025",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=61%2F2025%2FNĐ-CP",
+   "anchor": false,
+   "nhom": "Nghị định",
+   "note": "Liên kết tra cứu"
+  },
+  "ND274": {
+   "ten": "Nghị định 274/2026/NĐ-CP – lựa chọn nhà đầu tư dự án đầu tư kinh doanh",
+   "ngay": "07/7/2026",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=274%2F2026%2FNĐ-CP",
+   "anchor": false,
+   "nhom": "Nghị định",
+   "note": "Liên kết tra cứu"
+  },
+  "ND96": {
+   "ten": "Nghị định 96/2026/NĐ-CP hướng dẫn Luật Đầu tư",
+   "ngay": "31/3/2026",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=96%2F2026%2FNĐ-CP",
+   "anchor": false,
+   "nhom": "Nghị định",
+   "note": "Liên kết tra cứu"
+  },
+  "ND41": {
+   "ten": "Nghị định 41/2016/NĐ-CP – tổ chức nước ngoài nghiên cứu khoa học trong vùng biển VN",
+   "ngay": "2016",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=41%2F2016%2FNĐ-CP",
+   "anchor": false,
+   "nhom": "Nghị định",
+   "note": "Khả năng áp dụng <CẦN_XÁC_MINH>"
+  },
+  "LXD": {
+   "ten": "Luật Xây dựng số 135/2025/QH15",
+   "ngay": "10/12/2025; hiệu lực 01/7/2026",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=135%2F2025%2FQH15",
+   "anchor": false,
+   "nhom": "Luật",
+   "note": "Liên kết tra cứu"
+  },
+  "BLHH": {
+   "ten": "Bộ luật Hàng hải số 95/2015/QH13",
+   "ngay": "2015",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=95%2F2015%2FQH13",
+   "anchor": false,
+   "nhom": "Luật",
+   "note": "Liên kết tra cứu"
+  },
+  "L68": {
+   "ten": "Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp số 68/2025/QH15",
+   "ngay": "2025",
+   "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=68%2F2025%2FQH15",
+   "anchor": false,
+   "nhom": "Luật",
+   "note": "Liên kết tra cứu"
+  },
+  "QD138": {
+   "ten": "QĐ 138/QĐ-BNNMT giao KVB khảo sát NTB1 cho Petrovietnam",
+   "ngay": "14/01/2026",
+   "url": "https://vneconomy.vn/giao-quyen-su-dung-gan-64-nghin-ha-bien-cho-evn-va-pvn.htm",
+   "anchor": false,
+   "nhom": "Văn bản cá biệt",
+   "note": "Bản sao lưu tại Ban PTKD; liên kết là tin công bố"
+  },
+  "VB2895": {
+   "ten": "VB 2895/TDKT-PTKD đề xuất PVN giao nhiệm vụ cho PVEP",
+   "ngay": "13/11/2026",
+   "url": "",
+   "anchor": false,
+   "nhom": "Văn bản nội bộ",
+   "note": "Lưu tại Ban PTKD"
+  }
+ },
+ "bieuMau": {
+  "M01": {
+   "ten": "Mẫu số 01 – Đơn đề nghị giao khu vực biển",
+   "tt": "co",
+   "vb": "ND11",
+   "d": 15,
+   "ghi": "Phụ lục NĐ 11/2021/NĐ-CP (sửa đổi bởi NĐ 65/2025/NĐ-CP)"
+  },
+  "M05": {
+   "ten": "Mẫu số 05 – Sơ đồ khu vực biển đề nghị giao (tọa độ điểm góc)",
+   "tt": "co",
+   "vb": "ND11",
+   "d": 15,
+   "ghi": "Phụ lục NĐ 11/2021/NĐ-CP (sửa đổi bởi NĐ 65/2025/NĐ-CP)"
+  },
+  "TT79HS": {
+   "ten": "Đơn đề nghị thực hiện khảo sát ĐGNK và báo cáo thuyết minh",
+   "tt": "tp",
+   "vb": "TT79",
+   "d": 2,
+   "ghi": "Thành phần hồ sơ tại Điều 2 TT 79/2025; số hiệu mẫu tại phụ lục <CẦN_XÁC_MINH>; TT 79 hết hiệu lực 01/3/2027"
+  },
+  "KQKS": {
+   "ten": "Hồ sơ giao nộp kết quả khảo sát (01 bộ giấy + 01 bộ điện tử)",
+   "tt": "tu",
+   "vb": "ND58",
+   "d": 27,
+   "ghi": "Không có mẫu quy định; nội dung theo NĐ 58 Điều 27 khoản 3 điểm a"
+  },
+  "CTDT": {
+   "ten": "Hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án ĐGNK",
+   "tt": "tp",
+   "vb": "ND272",
+   "d": 10,
+   "ghi": "Thành phần theo NĐ 272 Điều 10 và pháp luật đầu tư; mẫu văn bản đề nghị theo văn bản hướng dẫn Luật Đầu tư 2025 <CẦN_XÁC_MINH>"
+  },
+  "DTM": {
+   "ten": "Văn bản đề nghị thẩm định và báo cáo ĐTM",
+   "tt": "tp",
+   "vb": "LBVMT",
+   "d": 34,
+   "ghi": "Mẫu tại phụ lục NĐ 08/2022/NĐ-CP (đã sửa đổi) <CẦN_XÁC_MINH số mẫu>"
+  },
+  "GPDL": {
+   "ten": "Hồ sơ cấp giấy phép hoạt động điện lực (phát điện)",
+   "tt": "tp",
+   "vb": "ND61",
+   "d": null,
+   "ghi": "Mẫu theo NĐ 61/2025/NĐ-CP <CẦN_XÁC_MINH số mẫu>"
+  },
+  "PPA": {
+   "ten": "Hợp đồng mua bán điện (PPA)",
+   "tt": "tp",
+   "vb": "ND58",
+   "d": 29,
+   "ghi": "Mẫu hợp đồng do Bộ Công Thương ban hành <CẦN_XÁC_MINH>"
+  },
+  "VB2895": {
+   "ten": "Văn bản đề xuất Petrovietnam giao nhiệm vụ chủ trì khảo sát",
+   "tt": "da",
+   "vb": "VB2895",
+   "d": null,
+   "ghi": "Đã ban hành 13/11/2026; dùng làm mẫu tham khảo cho khu vực khác"
+  },
+  "TTPH": {
+   "ten": "Thỏa thuận phối hợp khảo sát PVEP – VSP – PTSC",
+   "tt": "tu",
+   "vb": null,
+   "d": null,
+   "ghi": "Không có mẫu quy định; soạn mới (phạm vi, ngân sách, quyền dữ liệu, Tổ công tác/Ban điều phối)"
+  },
+  "TTR": {
+   "ten": "Tờ trình cổng quyết định (GATE) trình Ban TGĐ/HĐTV",
+   "tt": "tu",
+   "vb": null,
+   "d": null,
+   "ghi": "Theo quy chế văn thư và phân cấp của PVEP; chưa có mẫu riêng cho ĐGNK"
+  },
+  "SEP": {
+   "ten": "Kế hoạch thực hiện khảo sát (Survey Execution Plan), HSE, ERP",
+   "tt": "tu",
+   "vb": null,
+   "d": null,
+   "ghi": "Không có mẫu quy định; lập theo yêu cầu QĐ giao KVB Điều 2"
+  },
+  "TBQP": {
+   "ten": "Văn bản thông báo Quân khu, Hải quân, Cảnh sát biển, Biên phòng, Cảng vụ",
+   "tt": "tu",
+   "vb": "QD138",
+   "d": null,
+   "ghi": "Không có mẫu quy định; nghĩa vụ tại QĐ giao KVB Điều 2 khoản 6"
+  },
+  "PREFS": {
+   "ten": "Báo cáo Pre-FS / FS và mô hình tài chính",
+   "tt": "tu",
+   "vb": null,
+   "d": null,
+   "ghi": "Theo quy định quản lý đầu tư nội bộ PVEP <CẦN_XÁC_MINH>"
+  }
+ },
+ "nhomGiaiDoan": [
+  {
+   "ten": "Giai đoạn phát triển",
+   "tg": "3–5 năm",
+   "buoc": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "y": [
+    "Khảo sát tài nguyên gió, đáy biển, khí hậu và địa chất",
+    "Đánh giá tác động môi trường và xin các giấy phép quan trọng",
+    "Thiết kế tổng thể trang trại gió, mua sắm bộ phận chính và huy động vốn",
+    "Tham vấn cộng đồng, kết nối các bên liên quan"
+   ]
+  },
+  {
+   "ten": "Giai đoạn thi công",
+   "tg": "3–4 năm",
+   "buoc": [
+    8
+   ],
+   "y": [
+    "Thi công, chế tạo các hạng mục chính của trang trại điện gió",
+    "Chuẩn bị hạ tầng và hậu cần cho việc lắp đặt",
+    "Xây dựng hạ tầng truyền tải trên bờ",
+    "Lắp đặt và chạy thử trang trại gió ngoài khơi"
+   ]
+  },
+  {
+   "ten": "Giai đoạn vận hành",
+   "tg": "~25 năm",
+   "buoc": [
+    9,
+    10
+   ],
+   "y": [
+    "Vận hành, phát điện, bảo dưỡng",
+    "Kéo dài tuổi thọ, tái đầu tư, tháo dỡ"
+   ]
+  }
+ ],
+ "buoc": [
+  {
+   "n": 1,
+   "en": "Project setup",
+   "vi": "Thiết lập dự án",
+   "icon": "doc",
+   "mt": "Xác lập chủ thể, quyền khảo sát khu vực biển và cơ chế phối hợp.",
+   "viec": [
+    "Sàng lọc khu vực, đối chiếu quy hoạch điện và không gian biển",
+    "Xác định chủ thể khảo sát và mô hình hợp tác",
+    "Lập hồ sơ đề nghị giao thực hiện khảo sát và giao khu vực biển",
+    "Thành lập Tổ công tác / Ban điều phối"
+   ],
+   "ra": [
+    "Quyết định giao KVB khảo sát",
+    "Văn bản giao nhiệm vụ",
+    "Thỏa thuận phối hợp"
+   ],
+   "gate": [],
+   "tt": [
+    "S1",
+    "S1B"
+   ],
+   "bm": [
+    "M01",
+    "M05",
+    "TT79HS",
+    "VB2895",
+    "TTPH"
+   ],
+   "ct": "Ban PTKD",
+   "ph": "Ban CL&QTRR, Ban TCĐT, VSP, PTSC"
+  },
+  {
+   "n": 2,
+   "en": "Pre-feasibility",
+   "vi": "Tiền khả thi sơ bộ",
+   "icon": "search",
+   "mt": "Đánh giá sơ bộ tiềm năng, đấu nối, kinh tế để quyết định đầu tư ngân sách khảo sát.",
+   "viec": [
+    "Đánh giá gió sơ bộ (dữ liệu vệ tinh, tái phân tích)",
+    "Sơ bộ quy mô, công nghệ, phương án đấu nối",
+    "Mô hình kinh tế sàng lọc: CAPEX, OPEX, LCOE, IRR, NPV",
+    "Danh mục rủi ro, kế hoạch khảo sát"
+   ],
+   "ra": [
+    "Báo cáo sàng lọc cơ hội",
+    "Mô hình tài chính sơ bộ",
+    "Tờ trình GATE 0"
+   ],
+   "gate": [
+    "GATE 0"
+   ],
+   "tt": [],
+   "bm": [
+    "TTR"
+   ],
+   "ct": "Ban PTKD",
+   "ph": "Ban TCĐT, Ban Kỹ thuật, Ban CL&QTRR"
+  },
+  {
+   "n": 3,
+   "en": "Site Investigation",
+   "vi": "Khảo sát hiện trường",
+   "icon": "pin",
+   "mt": "Thu thập dữ liệu gió, đáy biển, địa chất, hải văn, môi trường đủ chất lượng để phát triển dự án.",
+   "viec": [
+    "Lựa chọn nhà thầu khảo sát; thủ tục trước khi ra khơi",
+    "Đo gió LiDAR nổi tối thiểu 12 tháng",
+    "Khảo sát địa vật lý, địa kỹ thuật, hải văn, môi trường",
+    "Thẩm tra độc lập; giao nộp kết quả trong 60 ngày"
+   ],
+   "ra": [
+    "Báo cáo tài nguyên gió (WRA)",
+    "Báo cáo địa vật lý, địa kỹ thuật",
+    "Hồ sơ giao nộp kết quả khảo sát"
+   ],
+   "gate": [
+    "GATE 1",
+    "GATE 2"
+   ],
+   "tt": [
+    "S2",
+    "S3"
+   ],
+   "bm": [
+    "SEP",
+    "TBQP",
+    "KQKS"
+   ],
+   "ct": "Ban PTKD",
+   "ph": "Ban Kỹ thuật, Ban MS/ĐT, Ban ATMT, VSP, PTSC"
+  },
+  {
+   "n": 4,
+   "en": "Concept & Design",
+   "vi": "Thiết kế ý tưởng",
+   "icon": "pen",
+   "mt": "Chuyển dữ liệu khảo sát thành phương án công suất, bố trí, đấu nối và Báo cáo Pre-FS.",
+   "viec": [
+    "Bố trí turbine, công nghệ; thiết kế sơ bộ móng, cáp, trạm biến áp ngoài khơi",
+    "Nghiên cứu đấu nối sơ bộ",
+    "Cảng, phương tiện thi công, phương án O&M",
+    "Mô hình tài chính và độ nhạy"
+   ],
+   "ra": [
+    "Báo cáo Pre-FS",
+    "Mô hình tài chính",
+    "Tờ trình GATE 3"
+   ],
+   "gate": [
+    "GATE 3"
+   ],
+   "tt": [],
+   "bm": [
+    "PREFS",
+    "TTR"
+   ],
+   "ct": "Ban PTKD",
+   "ph": "Ban Kỹ thuật, Ban TCĐT, tư vấn"
+  },
+  {
+   "n": 5,
+   "en": "Approval and permitting",
+   "vi": "Chấp thuận và cấp phép",
+   "icon": "stamp",
+   "mt": "Có quyết định chấp thuận chủ trương đầu tư, xác lập tư cách nhà đầu tư và các giấy phép chính.",
+   "viec": [
+    "Hồ sơ đề nghị chấp thuận CTĐT tại UBND tỉnh nơi có điểm gom công suất",
+    "Lựa chọn/chấp thuận nhà đầu tư; thành lập SPV",
+    "Đánh giá tác động môi trường (ĐTM)",
+    "Giao khu vực biển thực hiện dự án; thỏa thuận đấu nối"
+   ],
+   "ra": [
+    "QĐ chấp thuận CTĐT",
+    "Văn bản xác lập nhà đầu tư",
+    "QĐ phê duyệt ĐTM",
+    "QĐ giao KVB thực hiện dự án"
+   ],
+   "gate": [
+    "GATE 4"
+   ],
+   "tt": [
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "bm": [
+    "CTDT",
+    "DTM",
+    "M01",
+    "M05"
+   ],
+   "ct": "Ban PTKD / SPV",
+   "ph": "Ban CL&QTRR, Ban TCĐT, Ban ATMT"
+  },
+  {
+   "n": 6,
+   "en": "Detailed engineering",
+   "vi": "Thiết kế chi tiết",
+   "icon": "gear",
+   "mt": "Hoàn thiện FS, FEED và mô hình tài chính khả thi để ra quyết định đầu tư cuối cùng (FID).",
+   "viec": [
+    "Báo cáo nghiên cứu khả thi (FS); thẩm định theo pháp luật xây dựng",
+    "FEED: turbine, móng, OSS, cáp, SCADA",
+    "Đánh giá tài nguyên gió mức bankable, tư vấn độc lập",
+    "Hồ sơ FID"
+   ],
+   "ra": [
+    "Báo cáo FS",
+    "Hồ sơ FEED",
+    "Quyết định FID (GATE 5)"
+   ],
+   "gate": [
+    "GATE 5"
+   ],
+   "tt": [
+    "S8"
+   ],
+   "bm": [
+    "PREFS",
+    "TTR"
+   ],
+   "ct": "SPV",
+   "ph": "Ban Kỹ thuật, Ban TCĐT, PVEP"
+  },
+  {
+   "n": 7,
+   "en": "Funding and procurement",
+   "vi": "Thu xếp vốn và mua sắm",
+   "icon": "coins",
+   "mt": "Ký PPA, hợp đồng EPCI/turbine, hợp đồng tín dụng và đạt Financial Close.",
+   "viec": [
+    "Đàm phán, ký PPA",
+    "Lựa chọn nhà thầu turbine (TSA), EPCI, O&M",
+    "Hợp đồng tín dụng, bảo đảm, điều kiện giải ngân",
+    "Financial Close và lệnh khởi công (NTP)"
+   ],
+   "ra": [
+    "PPA",
+    "Hợp đồng EPCI, TSA",
+    "Financial Close (GATE 6)",
+    "NTP (GATE 7)"
+   ],
+   "gate": [
+    "GATE 6",
+    "GATE 7"
+   ],
+   "tt": [
+    "S8"
+   ],
+   "bm": [
+    "PPA"
+   ],
+   "ct": "SPV",
+   "ph": "Ban TCĐT, Ban MS/ĐT, PVEP"
+  },
+  {
+   "n": 8,
+   "en": "Construction and Installation",
+   "vi": "Thi công và lắp đặt",
+   "icon": "crane",
+   "mt": "Chế tạo, thi công, lắp đặt, chạy thử và đạt vận hành thương mại (COD).",
+   "viec": [
+    "Chế tạo turbine (khoảng 18 tháng, đường găng), móng, cáp, OSS",
+    "Hạ tầng cảng, truyền tải trên bờ",
+    "Lắp đặt ngoài khơi, đóng điện, chạy thử",
+    "Nghiệm thu, giấy phép môi trường, giấy phép hoạt động điện lực"
+   ],
+   "ra": [
+    "Hồ sơ hoàn công",
+    "Biên bản nghiệm thu",
+    "Xác nhận COD (GATE 8)"
+   ],
+   "gate": [
+    "GATE 8"
+   ],
+   "tt": [
+    "S9"
+   ],
+   "bm": [
+    "GPDL"
+   ],
+   "ct": "SPV / Nhà thầu EPCI",
+   "ph": "Ban Kỹ thuật, Ban ATMT"
+  },
+  {
+   "n": 9,
+   "en": "Operation and powering",
+   "vi": "Vận hành và phát điện",
+   "icon": "bolt",
+   "mt": "Vận hành an toàn, tối ưu sản lượng và doanh thu suốt vòng đời.",
+   "viec": [
+    "Quản lý tài sản, hiệu suất, sản lượng",
+    "Bảo dưỡng định kỳ và đột xuất",
+    "Quản lý PPA, doanh thu, báo cáo chủ sở hữu"
+   ],
+   "ra": [
+    "Báo cáo vận hành",
+    "Kế hoạch quản lý tài sản"
+   ],
+   "gate": [],
+   "tt": [],
+   "bm": [],
+   "ct": "SPV",
+   "ph": "PVEP (người đại diện vốn)"
+  },
+  {
+   "n": 10,
+   "en": "Repowering and maintenance",
+   "vi": "Bảo dưỡng và tái đầu tư",
+   "icon": "recycle",
+   "mt": "Kéo dài tuổi thọ hoặc thay mới thiết bị; tháo dỡ và hoàn trả khu vực biển khi kết thúc.",
+   "viec": [
+    "Đánh giá kéo dài tuổi thọ, repowering",
+    "Cập nhật kế hoạch tháo dỡ và dự phòng tài chính",
+    "Tháo dỡ, phục hồi môi trường, hoàn trả khu vực biển"
+   ],
+   "ra": [
+    "Nghiên cứu kéo dài tuổi thọ",
+    "Kế hoạch tháo dỡ"
+   ],
+   "gate": [],
+   "tt": [],
+   "bm": [],
+   "ct": "SPV",
+   "ph": "PVEP"
+  }
+ ],
+ "baselines": {
+  "ntb1": {
+   "nhan": "NTB1",
+   "ten": "Dự án ĐGNK Nam Trung Bộ 1",
+   "moTa": "Đã có QĐ 138/QĐ-BNNMT (14/01/2026) giao khu vực biển khảo sát cho Petrovietnam; PVEP đã đề xuất Petrovietnam giao nhiệm vụ chủ trì (VB 2895, 13/11/2026).",
+   "buocHienTai": 1,
+   "tienDoBuoc": 0.6,
+   "tg": {
+    "1": [
+     "2026-01",
+     "2027-05"
+    ],
+    "2": [
+     "2027-01",
+     "2027-05"
+    ],
+    "3": [
+     "2027-06",
+     "2028-11"
+    ],
+    "4": [
+     "2027-11",
+     "2029-08"
+    ],
+    "5": [
+     "2028-11",
+     "2031-06"
+    ],
+    "6": [
+     "2030-04",
+     "2031-11"
+    ],
+    "7": [
+     "2030-10",
+     "2032-06"
+    ],
+    "8": [
+     "2032-06",
+     "2035-03"
+    ],
+    "9": [
+     "2035-03",
+     "2060-03"
+    ],
+    "10": [
+     "2035-03",
+     "2062-12"
+    ]
+   },
+   "bang": [
+    [
+     "2026–2028",
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    [
+     "2029–2031",
+     [
+      5,
+      6,
+      7
+     ]
+    ],
+    [
+     "2032–2035",
+     [
+      8
+     ]
+    ],
+    [
+     "> 2035",
+     [
+      9,
+      10
+     ]
+    ]
+   ],
+   "gates": {
+    "GATE 0": "2027-05",
+    "GATE 1": "2027-05",
+    "GATE 2": "2028-11",
+    "GATE 3": "2029-08",
+    "GATE 4": "2030-12",
+    "GATE 5": "2031-11",
+    "GATE 6": "2032-06",
+    "GATE 7": "2032-06",
+    "GATE 8": "2035-03"
+   },
+   "cod": "2035-03",
+   "ctdt": "2030-04-02",
+   "trangThai": {
+    "1": [
+     "done:QĐ 138/QĐ-BNNMT giao 39.811,19 ha cho Petrovietnam, 36 tháng (14/01/2026)",
+     "done:Petrovietnam bổ sung ngành nghề “Sản xuất điện gió ngoài khơi” cho PVEP (NQ 5140/NQ-CNNL, 23/6/2026)",
+     "done:PVEP đề xuất Petrovietnam giao nhiệm vụ chủ trì, phối hợp VSP, PTSC (VB 2895, 13/11/2026)",
+     "doing:Chờ Petrovietnam giao nhiệm vụ cho PVEP",
+     "todo:Ký Thỏa thuận phối hợp PVEP–VSP–PTSC; lập Tổ công tác/Ban điều phối",
+     "todo:Trình GATE 0 và GATE 1 (05/2027)"
+    ]
+   },
+   "moc": [
+    {
+     "t": "QĐ 138/QĐ-BNNMT giao KVB khảo sát",
+     "d": "2026-01-14",
+     "k": "done"
+    },
+    {
+     "t": "VB 2895 đề xuất PVN giao nhiệm vụ",
+     "d": "2026-11-13",
+     "k": "done"
+    },
+    {
+     "t": "PVN giao nhiệm vụ; ký thỏa thuận PVEP–VSP–PTSC",
+     "d": "2027-01",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 0 + GATE 1: duyệt ngân sách khảo sát",
+     "d": "2027-05",
+     "k": "gate"
+    },
+    {
+     "t": "Ký hợp đồng khảo sát (trước)",
+     "d": "2027-07",
+     "k": "moc"
+    },
+    {
+     "t": "Bắt đầu đo gió LiDAR nổi",
+     "d": "2027-10",
+     "k": "moc"
+    },
+    {
+     "t": "Kết thúc thực địa",
+     "d": "2028-09-30",
+     "k": "moc"
+    },
+    {
+     "t": "Giao nộp kết quả khảo sát; GATE 2",
+     "d": "2028-11-22",
+     "k": "gate"
+    },
+    {
+     "t": "Hết hạn QĐ 138 (36 tháng)",
+     "d": "2029-01-14",
+     "k": "han"
+    },
+    {
+     "t": "GATE 3 – Phê duyệt Pre-FS",
+     "d": "2029-08",
+     "k": "gate"
+    },
+    {
+     "t": "Quyết định chấp thuận CTĐT",
+     "d": "2030-04-02",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 4 – Xác lập tư cách nhà đầu tư",
+     "d": "2030-12",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 5 – FID",
+     "d": "2031-11",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 6/7 – Financial Close, NTP",
+     "d": "2032-06",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 8 – COD",
+     "d": "2035-03",
+     "k": "gate"
+    }
+   ],
+   "rangBuoc": [
+    {
+     "ten": "Kết thúc thực địa trước hạn QĐ 138",
+     "han": "2029-01-14",
+     "kh": "2028-09-30",
+     "cc": [
+      {
+       "vb": "QD138",
+       "d": null,
+       "k": ""
+      },
+      {
+       "vb": "LDL",
+       "d": 27,
+       "k": "k2 điểm a"
+      }
+     ]
+    },
+    {
+     "ten": "Giao nộp kết quả khảo sát trong 60 ngày",
+     "han": "2028-11-29",
+     "kh": "2028-11-22",
+     "cc": [
+      {
+       "vb": "ND58",
+       "d": 27,
+       "k": "k3 điểm a"
+      }
+     ]
+    },
+    {
+     "ten": "Có quyết định CTĐT trước 01/01/2031",
+     "han": "2030-12-31",
+     "kh": "2030-04-02",
+     "cc": [
+      {
+       "vb": "NQ253",
+       "d": 16,
+       "k": "k2"
+      }
+     ]
+    },
+    {
+     "ten": "COD trong giai đoạn 2031–2035 theo quy hoạch",
+     "han": "2035-12-31",
+     "kh": "2035-03-03",
+     "cc": [
+      {
+       "vb": "QD768",
+       "d": null,
+       "k": ""
+      }
+     ]
+    }
+   ]
+  },
+  "chung": {
+   "nhan": "Khung chung",
+   "ten": "Khung chung cho dự án ĐGNK mới của PVEP",
+   "moTa": "Áp dụng cho khu vực mới, bắt đầu từ đầu dự án (T0 = 01/2027): phải lập hồ sơ xin giao thực hiện khảo sát và giao khu vực biển trước khi khảo sát.",
+   "buocHienTai": 1,
+   "tienDoBuoc": 0.0,
+   "tg": {
+    "1": [
+     "2027-01",
+     "2027-12"
+    ],
+    "2": [
+     "2027-01",
+     "2027-07"
+    ],
+    "3": [
+     "2027-08",
+     "2029-04"
+    ],
+    "4": [
+     "2028-02",
+     "2029-12"
+    ],
+    "5": [
+     "2029-04",
+     "2031-10"
+    ],
+    "6": [
+     "2030-08",
+     "2032-03"
+    ],
+    "7": [
+     "2031-02",
+     "2032-10"
+    ],
+    "8": [
+     "2032-10",
+     "2035-07"
+    ],
+    "9": [
+     "2035-07",
+     "2060-07"
+    ],
+    "10": [
+     "2035-07",
+     "2062-07"
+    ]
+   },
+   "bang": [
+    [
+     "2027–2028",
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    [
+     "2029–2031",
+     [
+      5,
+      6,
+      7
+     ]
+    ],
+    [
+     "2032–2035",
+     [
+      8
+     ]
+    ],
+    [
+     "> 2035",
+     [
+      9,
+      10
+     ]
+    ]
+   ],
+   "gates": {
+    "GATE 0": "2027-06-02",
+    "GATE 1": "2027-08-02",
+    "GATE 2": "2029-03-19",
+    "GATE 3": "2029-12-10",
+    "GATE 4": "2031-04-11",
+    "GATE 5": "2032-03-11",
+    "GATE 6": "2032-10-10",
+    "GATE 7": "2032-10-10",
+    "GATE 8": "2035-07-12"
+   },
+   "cod": "2035-07-12",
+   "ctdt": "2030-08-11",
+   "trangThai": {
+    "1": [
+     "todo:Sàng lọc khu vực, xin ý kiến Petrovietnam về chủ thể khảo sát",
+     "todo:Lập hồ sơ đề nghị giao thực hiện khảo sát (Đơn + báo cáo thuyết minh)",
+     "todo:Lập hồ sơ đề nghị giao khu vực biển (Mẫu 01, Mẫu 05)",
+     "todo:Bộ NN&MT thẩm tra, lấy ý kiến các Bộ, quyết định giao (dự kiến 12/2027)"
+    ]
+   },
+   "moc": [
+    {
+     "t": "T0 – Khởi động sàng lọc cơ hội",
+     "d": "2027-01-01",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 0 – Chủ trương nghiên cứu cơ hội",
+     "d": "2027-06-02",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 1 – Duyệt nộp hồ sơ khảo sát",
+     "d": "2027-08-02",
+     "k": "gate"
+    },
+    {
+     "t": "QĐ giao thực hiện khảo sát và giao KVB (dự kiến)",
+     "d": "2027-12-10",
+     "k": "moc"
+    },
+    {
+     "t": "Kết thúc thực địa",
+     "d": "2029-02-08",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 2 – Xác nhận kết quả khảo sát",
+     "d": "2029-03-19",
+     "k": "gate"
+    },
+    {
+     "t": "Giao nộp kết quả khảo sát",
+     "d": "2029-04-02",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 3 – Phê duyệt Pre-FS",
+     "d": "2029-12-10",
+     "k": "gate"
+    },
+    {
+     "t": "Quyết định chấp thuận CTĐT",
+     "d": "2030-08-11",
+     "k": "moc"
+    },
+    {
+     "t": "GATE 4 – Xác lập tư cách nhà đầu tư",
+     "d": "2031-04-11",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 5 – FID",
+     "d": "2032-03-11",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 6/7 – Financial Close, NTP",
+     "d": "2032-10-10",
+     "k": "gate"
+    },
+    {
+     "t": "GATE 8 – COD",
+     "d": "2035-07-12",
+     "k": "gate"
+    }
+   ],
+   "rangBuoc": [
+    {
+     "ten": "Nộp hồ sơ giao khảo sát khi TT 79/2025 còn hiệu lực (đến 01/3/2027)",
+     "han": "2027-03-01",
+     "kh": "2027-08-17",
+     "cc": [
+      {
+       "vb": "TT79",
+       "d": null,
+       "k": ""
+      }
+     ],
+     "note": "Cần văn bản thay thế TT 79 <CẦN_XÁC_MINH>"
+    },
+    {
+     "ten": "Kết thúc thực địa trong thời hạn giao KVB (36 tháng)",
+     "han": "2030-12-10",
+     "kh": "2029-02-08",
+     "cc": [
+      {
+       "vb": "ND58",
+       "d": 27,
+       "k": ""
+      }
+     ]
+    },
+    {
+     "ten": "Giao nộp kết quả khảo sát trong 60 ngày",
+     "han": "2029-04-09",
+     "kh": "2029-04-02",
+     "cc": [
+      {
+       "vb": "ND58",
+       "d": 27,
+       "k": "k3 điểm a"
+      }
+     ]
+    },
+    {
+     "ten": "Có quyết định CTĐT trước 01/01/2031",
+     "han": "2030-12-31",
+     "kh": "2030-08-11",
+     "cc": [
+      {
+       "vb": "NQ253",
+       "d": 16,
+       "k": "k2"
+      }
+     ]
+    },
+    {
+     "ten": "COD trong giai đoạn 2031–2035 theo quy hoạch",
+     "han": "2035-12-31",
+     "kh": "2035-07-12",
+     "cc": [
+      {
+       "vb": "QD768",
+       "d": null,
+       "k": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "thuTuc": [
+  {
+   "ma": "S1",
+   "buoc": 1,
+   "ten": "Giao thực hiện khảo sát và giao khu vực biển để khảo sát",
+   "cq": "Bộ Nông nghiệp và Môi trường (Cục Biển và Hải đảo Việt Nam)",
+   "tg": "Thẩm tra ≤3 ngày làm việc; lấy ý kiến các Bộ, UBND tỉnh; quyết định ≤3 ngày làm việc sau khi trình",
+   "cc": [
+    {
+     "vb": "LDL",
+     "d": 27,
+     "k": "k2 điểm a"
+    },
+    {
+     "vb": "ND58",
+     "d": 26,
+     "k": "k1, k2"
+    },
+    {
+     "vb": "ND58",
+     "d": 27,
+     "k": "k5"
+    },
+    {
+     "vb": "TT79",
+     "d": 2,
+     "k": ""
+    },
+    {
+     "vb": "ND11",
+     "d": 15,
+     "k": ""
+    },
+    {
+     "vb": "ND11",
+     "d": 16,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "TT79HS",
+    "M01",
+    "M05"
+   ],
+   "ntb1": "done",
+   "ntb1Ghi": "Đã có: QĐ 138/QĐ-BNNMT ngày 14/01/2026 giao Petrovietnam 39.811,19 ha, 36 tháng, không thu tiền sử dụng KVB."
+  },
+  {
+   "ma": "S1B",
+   "buoc": 1,
+   "ten": "Petrovietnam giao nhiệm vụ cho đơn vị thực hiện; thỏa thuận phối hợp",
+   "cq": "Petrovietnam (nội bộ Tập đoàn)",
+   "tg": "Không quy định thời hạn",
+   "cc": [
+    {
+     "vb": "ND58",
+     "d": 26,
+     "k": "k1 điểm b, d"
+    },
+    {
+     "vb": "ND58",
+     "d": 27,
+     "k": ""
+    },
+    {
+     "vb": "LDL",
+     "d": 27,
+     "k": "k2 điểm a"
+    }
+   ],
+   "bm": [
+    "VB2895",
+    "TTPH"
+   ],
+   "ntb1": "doing",
+   "ntb1Ghi": "PVEP đã trình VB 2895 ngày 13/11/2026; Petrovietnam vẫn là chủ thể được giao KVB, việc giao nhiệm vụ không chuyển quyền sử dụng KVB.",
+   "chungGhi": "Với khu vực mới: xác định chủ thể đứng tên hồ sơ ngay tại bước 1."
+  },
+  {
+   "ma": "S2",
+   "buoc": 3,
+   "ten": "Thủ tục trước khi ra khơi",
+   "cq": "Quân khu, Hải quân, Cảnh sát biển, Biên phòng, Cảng vụ hàng hải; cơ quan cấp phép tần số",
+   "tg": "Trước khi triển khai khảo sát",
+   "cc": [
+    {
+     "vb": "QD138",
+     "d": null,
+     "k": ""
+    },
+    {
+     "vb": "BLHH",
+     "d": null,
+     "k": ""
+    },
+    {
+     "vb": "ND41",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "TBQP",
+    "SEP"
+   ],
+   "ntb1": "todo"
+  },
+  {
+   "ma": "S3",
+   "buoc": 3,
+   "ten": "Khảo sát, thẩm tra độc lập và giao nộp kết quả",
+   "cq": "Bộ Công Thương và Bộ Nông nghiệp và Môi trường (nhận kết quả)",
+   "tg": "Giao nộp trong 60 ngày kể từ khi kết thúc khảo sát",
+   "cc": [
+    {
+     "vb": "ND58",
+     "d": 27,
+     "k": "k2 điểm d, k3 điểm a"
+    },
+    {
+     "vb": "LDL",
+     "d": 27,
+     "k": "k4"
+    }
+   ],
+   "bm": [
+    "KQKS"
+   ],
+   "ntb1": "todo"
+  },
+  {
+   "ma": "S4",
+   "buoc": 5,
+   "ten": "Hồ sơ đề nghị chấp thuận chủ trương đầu tư",
+   "cq": "UBND tỉnh nơi có điểm gom công suất (Chủ tịch UBND tỉnh quyết định)",
+   "tg": "Chỉ tiếp nhận khi đã có kết quả khảo sát; quyết định CTĐT trước 01/01/2031",
+   "cc": [
+    {
+     "vb": "NQ253",
+     "d": 12,
+     "k": ""
+    },
+    {
+     "vb": "NQ253",
+     "d": 16,
+     "k": "k2"
+    },
+    {
+     "vb": "ND272",
+     "d": 8,
+     "k": ""
+    },
+    {
+     "vb": "ND272",
+     "d": 10,
+     "k": "k2–k4"
+    },
+    {
+     "vb": "LDT",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "CTDT"
+   ],
+   "ntb1": "todo",
+   "luuY": "Điều kiện vốn: vốn chủ sở hữu tối thiểu 20% tổng vốn đầu tư; liên danh được cộng năng lực (NĐ 272 Đ8)."
+  },
+  {
+   "ma": "S5",
+   "buoc": 5,
+   "ten": "Lựa chọn / chấp thuận nhà đầu tư",
+   "cq": "Cơ quan có thẩm quyền theo pháp luật đầu tư, đấu thầu, điện lực",
+   "tg": "Theo hình thức áp dụng <CẦN_XÁC_MINH>",
+   "cc": [
+    {
+     "vb": "ND272",
+     "d": 10,
+     "k": "k5"
+    },
+    {
+     "vb": "LDL",
+     "d": 28,
+     "k": ""
+    },
+    {
+     "vb": "ND274",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [],
+   "ntb1": "todo",
+   "luuY": "Việc PVN được giao khảo sát không đồng nghĩa PVN hoặc PVEP đã là nhà đầu tư."
+  },
+  {
+   "ma": "S6",
+   "buoc": 5,
+   "ten": "Phê duyệt góp vốn nội bộ và thành lập doanh nghiệp dự án (SPV)",
+   "cq": "PVEP, Petrovietnam; cơ quan đăng ký kinh doanh",
+   "tg": "Theo quy chế phân cấp",
+   "cc": [
+    {
+     "vb": "L68",
+     "d": null,
+     "k": ""
+    },
+    {
+     "vb": "LDT",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "TTR"
+   ],
+   "ntb1": "todo",
+   "luuY": "Tỷ lệ định hướng (VB 2895): PVEP 50–60%, VSP 20–25%, PTSC 20–25%."
+  },
+  {
+   "ma": "S7",
+   "buoc": 5,
+   "ten": "ĐTM và giao khu vực biển để thực hiện dự án",
+   "cq": "Bộ Nông nghiệp và Môi trường",
+   "tg": "Theo pháp luật môi trường và biển",
+   "cc": [
+    {
+     "vb": "LBVMT",
+     "d": 30,
+     "k": ""
+    },
+    {
+     "vb": "LBVMT",
+     "d": 34,
+     "k": ""
+    },
+    {
+     "vb": "ND58",
+     "d": 27,
+     "k": "k5 điểm b (≤5 ha/MW)"
+    },
+    {
+     "vb": "ND11",
+     "d": 15,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "DTM",
+    "M01",
+    "M05"
+   ],
+   "ntb1": "todo"
+  },
+  {
+   "ma": "S8",
+   "buoc": 6,
+   "ten": "Đấu nối, thẩm định FS/thiết kế, PPA, giấy phép xây dựng",
+   "cq": "Đơn vị quản lý lưới điện; cơ quan chuyên môn về xây dựng; bên mua điện",
+   "tg": "Trước FID và Financial Close",
+   "cc": [
+    {
+     "vb": "LDL",
+     "d": null,
+     "k": ""
+    },
+    {
+     "vb": "ND58",
+     "d": 29,
+     "k": ""
+    },
+    {
+     "vb": "LXD",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "PPA"
+   ],
+   "ntb1": "todo"
+  },
+  {
+   "ma": "S9",
+   "buoc": 8,
+   "ten": "Nghiệm thu, giấy phép môi trường, giấy phép hoạt động điện lực → COD",
+   "cq": "Bộ Nông nghiệp và Môi trường; Bộ Công Thương",
+   "tg": "Trước vận hành thương mại",
+   "cc": [
+    {
+     "vb": "LBVMT",
+     "d": 39,
+     "k": ""
+    },
+    {
+     "vb": "ND61",
+     "d": null,
+     "k": ""
+    }
+   ],
+   "bm": [
+    "GPDL"
+   ],
+   "ntb1": "todo"
+  }
+ ],
+ "ntb1Info": [
+  [
+   "Chủ thể được giao KVB khảo sát",
+   "Petrovietnam"
+  ],
+  [
+   "Diện tích",
+   "39.811,19 ha"
+  ],
+  [
+   "Độ sâu / độ cao sử dụng",
+   "đến 140 m / đến 40 m"
+  ],
+  [
+   "Thời hạn",
+   "36 tháng từ 14/01/2026"
+  ],
+  [
+   "Tiền sử dụng KVB",
+   "Không phải nộp"
+  ],
+  [
+   "Vị trí",
+   "Ngoài khơi tỉnh Lâm Đồng"
+  ],
+  [
+   "Công suất dự kiến",
+   "<CẦN_XÁC_MINH>"
+  ],
+  [
+   "Tổng mức đầu tư",
+   "<CẦN_BÁO_GIÁ>"
+  ]
+ ],
+ "nghiaVu138": [
+  "Không chuyển nhượng, thế chấp, góp vốn, cho thuê quyền sử dụng KVB (Điều 2 khoản 3)",
+  "Không yêu cầu hoàn trả kinh phí trong mọi trường hợp; giao nộp kết quả theo NĐ 58 Điều 27 khoản 3 (Điều 2 khoản 5)",
+  "Thông báo, phối hợp Quân khu 7, Hải quân, Cảnh sát biển, Biên phòng, Cảng vụ trước và trong khảo sát (Điều 2 khoản 6)",
+  "Ưu tiên tạo điều kiện cho hoạt động dầu khí hiện hữu và tương lai, tránh chồng lấn (Điều 2 khoản 6)",
+  "Báo cáo tình hình sử dụng KVB cho Bộ NN&MT (Điều 2 khoản 12)"
+ ],
+ "hopTac": [
+  [
+   "PVEP",
+   50,
+   60,
+   "#00A651"
+  ],
+  [
+   "VSP",
+   20,
+   25,
+   "#2E3192"
+  ],
+  [
+   "PTSC",
+   20,
+   25,
+   "#00B29A"
+  ]
+ ],
+ "viecTiepTheo": [
+  {
+   "t": "Petrovietnam giao nhiệm vụ cho PVEP chủ trì khảo sát NTB1",
+   "ai": "Petrovietnam (Ban Đ&NLTT)",
+   "han": "01/2027"
+  },
+  {
+   "t": "Ký Thỏa thuận phối hợp PVEP–VSP–PTSC; lập Tổ công tác/Ban điều phối",
+   "ai": "Ban PTKD",
+   "han": "Sau khi có văn bản giao nhiệm vụ"
+  },
+  {
+   "t": "Xác nhận giai đoạn vận hành, công suất, điểm gom của NTB1 trong quy hoạch điện",
+   "ai": "Ban PTKD, Ban CL&QTRR",
+   "han": "Trước GATE 1"
+  },
+  {
+   "t": "Phê duyệt ngân sách khảo sát từ vốn chủ sở hữu PVEP; trình GATE 0 + GATE 1",
+   "ai": "Ban PTKD, Ban TCĐT",
+   "han": "05/2027"
+  },
+  {
+   "t": "Lựa chọn và ký hợp đồng nhà thầu khảo sát",
+   "ai": "Ban MS/ĐT, Ban PTKD",
+   "han": "Trước 07/2027"
+  }
+ ],
+ "canXacMinh": [
+  "Tư cách pháp lý của PVEP so với “doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ” (Luật Điện lực Điều 27 khoản 2 điểm a, Điều 28)",
+  "Giai đoạn vận hành, công suất và điểm gom của NTB1 trong Quy hoạch điện VIII điều chỉnh và Kế hoạch thực hiện",
+  "Phạm vi Petrovietnam – CIP (~1 GW) và phần đề xuất của liên danh PVEP–VSP–PTSC (~1 GW) trong 39.811,19 ha",
+  "Văn bản thay thế TT 79/2025/TT-BNNMT sau 01/3/2027 (áp dụng cho Khung chung)",
+  "Mẫu văn bản đề nghị chấp thuận CTĐT theo Luật Đầu tư 2025 và hình thức lựa chọn nhà đầu tư áp dụng",
+  "Khung giá phát điện ĐGNK hiện hành; ngưỡng IRR, NPV, DSCR nội bộ cho GATE 3, GATE 5",
+  "Thẩm quyền phê duyệt từng GATE theo Điều lệ, quy chế phân cấp PVEP và Petrovietnam"
+ ],
+ "gates": [
+  {
+   "gate": "GATE 0",
+   "noidung": "Phê duyệt cơ hội nghiên cứu",
+   "wbs": "0.10",
+   "ngay": "2027-06-02",
+   "dauvao": "Hồ sơ GĐ0 hoàn thành; ý kiến các Ban",
+   "tailieu": "Báo cáo sàng lọc; bản đồ GIS; ma trận pháp lý; mô hình tài chính sơ bộ; danh mục rủi ro",
+   "tieuchi": "Phù hợp quy hoạch; khả năng tiếp cận quyền khảo sát; chồng lấn; điểm gom; tư cách PVEP; dữ liệu tối thiểu; chi phí nghiên cứu (11 tiêu chí G1 – tài liệu GĐ01)",
+   "capqd": "Ban TGĐ PVEP <CẦN_XÁC_MINH>",
+   "pass": "Tất cả tiêu chí Go hoặc chỉ dữ liệu kỹ thuật, chi phí ở mức Hold",
+   "hold": "Thiếu ý kiến PVN về tư cách PVEP; chưa rõ giai đoạn vận hành trong QHĐ",
+   "reject": "Khu vực không còn khả năng tiếp cận; chồng lấn loại trừ; không có chủ thể đáp ứng điều kiện",
+   "nguoi": "Trưởng Ban PTKD",
+   "hequa": "Dừng nghiên cứu, lưu hồ sơ; hoặc chuyển hợp tác/M&A",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 1",
+   "noidung": "Phê duyệt nộp hồ sơ xin giao khảo sát và triển khai khảo sát",
+   "wbs": "1.1.5",
+   "ngay": "2027-08-02",
+   "dauvao": "Văn bản chỉ đạo của PVN; đề án khảo sát; hồ sơ năng lực; dự toán",
+   "tailieu": "Đề án khảo sát; bản đồ tọa độ; hồ sơ năng lực tài chính; cam kết; dự toán; KHLCNT dự thảo",
+   "tieuchi": "Chủ thể đứng tên đúng tuyến (R1/R2); đáp ứng điều kiện đơn vị khảo sát; khu vực chưa giao cho chủ thể khác; tiến độ khảo sát nằm trong thời hạn giao dự kiến",
+   "capqd": "Ban TGĐ PVEP (ngân sách theo hạn mức) <CẦN_XÁC_MINH>",
+   "pass": "Có văn bản PVN; hồ sơ đủ thành phần; ngân sách bố trí",
+   "hold": "Chưa có văn bản PVN; chưa xác minh tình trạng khu vực",
+   "reject": "Khu vực đã giao cho chủ thể khác; không đáp ứng điều kiện vốn",
+   "nguoi": "Trưởng Ban PTKD",
+   "hequa": "Không có quyền khảo sát; chuyển sang hợp tác/M&A hoặc dừng",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 2",
+   "noidung": "Xác nhận kết quả khảo sát và tiềm năng khu vực",
+   "wbs": "1.9.6",
+   "ngay": "2029-03-19",
+   "dauvao": "Báo cáo thẩm tra; dữ liệu đạt QA/QC",
+   "tailieu": "Survey Execution Report; WRA; Geophysical; Geotechnical; Metocean; Environmental Baseline; PSA Report",
+   "tieuchi": "Độ phủ dữ liệu đo gió ≥ ngưỡng chấp nhận <CẦN_XÁC_MINH>; Net AEP P50/P90; điều kiện nền phù hợp móng; không phát hiện ràng buộc loại trừ",
+   "capqd": "Ban TGĐ PVEP <CẦN_XÁC_MINH>",
+   "pass": "Dữ liệu đạt yêu cầu thẩm tra; tiềm năng đủ để lập Pre-FS",
+   "hold": "Cần đo bổ sung hoặc thẩm tra lại",
+   "reject": "Tiềm năng hoặc điều kiện nền không đáp ứng",
+   "nguoi": "Trưởng Ban Kỹ thuật",
+   "hequa": "Dừng phát triển hoặc thu hẹp phạm vi",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 3",
+   "noidung": "Phê duyệt Pre-FS và phương án phát triển",
+   "wbs": "2.19",
+   "ngay": "2029-12-10",
+   "dauvao": "GATE 2 Pass; Pre-FS thẩm định nội bộ",
+   "tailieu": "Pre-FS; Preliminary Financial Model; Grid Study sơ bộ; ESIA scoping; Legal DD",
+   "tieuchi": "IRR/NPV so với ngưỡng nội bộ <CẦN_XÁC_MINH>; LCOE so khung giá BCT <CẦN_XÁC_MINH>; khả năng đấu nối; phương án liên danh",
+   "capqd": "HĐTV PVEP <CẦN_XÁC_MINH>",
+   "pass": "Chỉ tiêu kinh tế đạt ngưỡng; điều kiện tiên quyết rõ",
+   "hold": "Khung giá/đấu nối chưa rõ",
+   "reject": "Không đạt ngưỡng kinh tế ở kịch bản cơ sở",
+   "nguoi": "Trưởng Ban TCĐT",
+   "hequa": "Không lập hồ sơ CTĐT",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 4",
+   "noidung": "Hoàn thành thủ tục đầu tư và xác lập tư cách nhà đầu tư",
+   "wbs": "3.15",
+   "ngay": "2031-04-11",
+   "dauvao": "Quyết định CTĐT; văn bản chấp thuận NĐT; SPV",
+   "tailieu": "Investment Approval Dossier; QĐ CTĐT; văn bản xác lập NĐT; GCN ĐKDN/ĐKĐT",
+   "tieuchi": "Tư cách NĐT của liên danh/PVEP được xác lập; tỷ lệ góp vốn PVEP được phê duyệt",
+   "capqd": "HĐTV PVEP <CẦN_XÁC_MINH>",
+   "pass": "Có văn bản xác lập tư cách NĐT; PVEP có quyết định góp vốn",
+   "hold": "Đang chờ kết quả lựa chọn NĐT",
+   "reject": "Không được chấp thuận/không trúng thầu",
+   "nguoi": "Trưởng Ban PTKD",
+   "hequa": "Thu hồi chi phí khảo sát theo NĐ 272 Đ6 (nếu áp dụng); đóng dự án",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 5",
+   "noidung": "Phê duyệt FS và quyết định đầu tư cuối cùng (FID)",
+   "wbs": "4.20",
+   "ngay": "2032-03-11",
+   "dauvao": "ĐTM duyệt; QĐ giao KVB thực hiện dự án; thỏa thuận đấu nối; PPA thống nhất; FS thẩm định",
+   "tailieu": "FS; FEED; Detailed Financial Model; Investment Proposal; Risk Assessment; Financing Plan",
+   "tieuchi": "IRR vốn chủ, DSCR tối thiểu <CẦN_XÁC_MINH>; rủi ro chính có biện pháp; hợp đồng chính sẵn sàng ký",
+   "capqd": "HĐTV PVEP; PVN theo phân cấp <CẦN_XÁC_MINH>",
+   "pass": "Đủ điều kiện pháp lý và thương mại; chỉ tiêu đạt ngưỡng",
+   "hold": "Thiếu một điều kiện chính (PPA, KVB, ĐTM)",
+   "reject": "Không khả thi tài chính",
+   "nguoi": "Trưởng Ban TCĐT",
+   "hequa": "Không ký hợp đồng EPCI/TSA; tái cấu trúc dự án",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 6",
+   "noidung": "Đạt Financial Close",
+   "wbs": "5.11",
+   "ngay": "2032-10-10",
+   "dauvao": "Hợp đồng tín dụng, TSA, EPCI, PPA, đấu nối đã ký",
+   "tailieu": "Financing Agreements; CP checklist; Financial Close Certificate",
+   "tieuchi": "Toàn bộ điều kiện tiên quyết giải ngân hoàn thành",
+   "capqd": "HĐTV SPV/PVEP <CẦN_XÁC_MINH>",
+   "pass": "CP hoàn thành, bên cho vay xác nhận",
+   "hold": "Một số CP chưa hoàn thành",
+   "reject": "Bên cho vay rút cam kết",
+   "nguoi": "Trưởng Ban TCĐT",
+   "hequa": "Hợp đồng TSA/EPCI không có hiệu lực; trượt COD",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 7",
+   "noidung": "Phê duyệt chuyển sang thi công (NTP)",
+   "wbs": "5.12",
+   "ngay": "2032-10-10",
+   "dauvao": "FC; thủ tục hàng hải; PCCC; đất trên bờ; tư vấn giám sát",
+   "tailieu": "NTP package; HSE plan thi công; kế hoạch chất lượng",
+   "tieuchi": "Đủ giấy phép trước thi công; nhà thầu sẵn sàng",
+   "capqd": "Ban TGĐ/HĐTV SPV <CẦN_XÁC_MINH>",
+   "pass": "Đủ giấy phép, nguồn vốn",
+   "hold": "Thiếu giấy phép hạng mục không găng",
+   "reject": "Thiếu giấy phép găng",
+   "nguoi": "Giám đốc dự án SPV",
+   "hequa": "Phạt chậm NTP theo hợp đồng",
+   "kq": ""
+  },
+  {
+   "gate": "GATE 8",
+   "noidung": "Nghiệm thu và COD",
+   "wbs": "7.8",
+   "ngay": "2035-07-12",
+   "dauvao": "Thử nghiệm đạt; giấy phép HĐĐL; nghiệm thu; GPMT",
+   "tailieu": "Commissioning Report; Acceptance Certificates; COD Confirmation; Operational Readiness",
+   "tieuchi": "Đạt yêu cầu PPA và quy định vận hành hệ thống điện",
+   "capqd": "HĐTV SPV; bên mua điện xác nhận COD <CẦN_XÁC_MINH>",
+   "pass": "Đủ chứng chỉ, giấy phép",
+   "hold": "Thiếu hạng mục phụ (punch list)",
+   "reject": "Không đạt thử nghiệm lưới",
+   "nguoi": "Giám đốc dự án SPV",
+   "hequa": "Chậm doanh thu; phạt theo PPA <CẦN_XÁC_MINH>",
+   "kq": ""
+  }
+ ],
+ "ruiRo": [
+  {
+   "ma": "R-LEG-01",
+   "nhom": "Pháp lý",
+   "mota": "Chủ thể đứng tên hồ sơ khảo sát chưa được PVN chỉ đạo; tư cách PVEP chưa xác định",
+   "nguyennhan": "Luật ĐL Đ27 k2a chỉ áp dụng cho DN 100% vốn NN; quyền KVB không được góp vốn, chuyển nhượng",
+   "xs": 4,
+   "ah": 5,
+   "diem": 20,
+   "muc": "Cao",
+   "bienphap": "Gửi văn bản đề nghị PVN ngay sau sàng lọc; chuẩn bị song song hồ sơ R1 và R2",
+   "phutrach": "Ban PTKD",
+   "thoihan": "0.9 / 04/2027",
+   "canhbao": "Chưa có phản hồi PVN sau 60 ngày",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-LEG-02",
+   "nhom": "Pháp lý",
+   "mota": "Giai đoạn vận hành của dự án trong QHĐ không rõ hoặc thay đổi",
+   "nguyennhan": "KH thực hiện QHĐ có thể điều chỉnh cập nhật (NQ 253 Đ4)",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Xin xác nhận BCT qua PVN; theo dõi điều chỉnh cập nhật quy hoạch",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "0.2.4 / 02/2027",
+   "canhbao": "Dự thảo điều chỉnh KH thực hiện được công bố",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-LEG-03",
+   "nhom": "Pháp lý",
+   "mota": "Văn bản hướng dẫn thay đổi (Luật ĐT 2025, Luật XD 2025, Luật BVMT sđ 2025, Luật Dầu khí 2026)",
+   "nguyennhan": "Khung pháp lý đang chuyển tiếp",
+   "xs": 4,
+   "ah": 3,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Rà soát pháp lý hàng quý; cập nhật sheet Can_cu_PL",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "Hàng quý",
+   "canhbao": "Văn bản mới ban hành",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-LEG-04",
+   "nhom": "Pháp lý",
+   "mota": "Không kịp CTĐT trước 31/12/2030",
+   "nguyennhan": "NQ 253 hết hiệu lực; ưu đãi NĐ 58 Đ25 yêu cầu CTĐT trước 01/01/2031",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Giữ float ≥6 tháng; chuẩn bị hồ sơ CTĐT song song Pre-FS",
+   "phutrach": "Ban PTKD",
+   "thoihan": "3.10 / 12/2030",
+   "canhbao": "Kết quả khảo sát trễ hơn 11/2028",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-LEG-05",
+   "nhom": "Pháp lý",
+   "mota": "Thời hạn thẩm định CTĐT, ĐTM, giao KVB kéo dài",
+   "nguyennhan": "Thời hạn pháp định chưa xác định; nhiều Bộ cho ý kiến",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Làm việc sớm với cơ quan thẩm định; dự phòng 3–4 tháng/thủ tục",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "GĐ3–GĐ4",
+   "canhbao": "Yêu cầu bổ sung hồ sơ lần 2",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-LEG-06",
+   "nhom": "Pháp lý",
+   "mota": "TT 79/2025/TT-BNNMT hết hiệu lực 01/3/2027; chưa rõ văn bản thay thế",
+   "nguyennhan": "Thời hạn hiệu lực của TT 79 (nguồn thứ cấp)",
+   "xs": 4,
+   "ah": 4,
+   "diem": 16,
+   "muc": "Cao",
+   "bienphap": "Xác minh văn bản thay thế; cân nhắc nộp hồ sơ trước 01/3/2027 nếu đủ điều kiện",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "1.2.1",
+   "canhbao": "Dự thảo văn bản thay thế",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SEA-04",
+   "nhom": "Giao khu vực biển",
+   "mota": "Khu vực đã/đang được giao khảo sát cho chủ thể khác; mỗi dự án chỉ một đơn vị khảo sát",
+   "nguyennhan": "NĐ 272 Đ13 k2; Đ9 k1",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Kiểm tra ở GĐ0 (0.2.3); văn bản hỏi Bộ NN&MT; chuyển sang hợp tác/M&A nếu đã giao",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "0.2.3",
+   "canhbao": "Thông tin giao KVB mới công bố",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SEA-05",
+   "nhom": "Giao khu vực biển",
+   "mota": "Một trong các Bộ (QP, CA, NG, TC, CT, XD) không thống nhất khi lấy ý kiến",
+   "nguyennhan": "Khu vực nhạy cảm QP-AN, hàng hải, dầu khí",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Làm việc trước với các Bộ; điều chỉnh ranh giới tránh vùng Đỏ",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "1.2.5–1.2.6",
+   "canhbao": "Ý kiến không thống nhất",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SEA-01",
+   "nhom": "Giao khu vực biển",
+   "mota": "Hết thời hạn giao KVB khảo sát trước khi kết thúc khảo sát",
+   "nguyennhan": "Chậm lựa chọn nhà thầu, thời tiết",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Thực địa kết thúc trước hạn ≥3 tháng; theo dõi cửa sổ thời tiết",
+   "phutrach": "Ban PTKD",
+   "thoihan": "1.5.4 / 09/2028",
+   "canhbao": "Hợp đồng khảo sát ký sau 08/2027",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SEA-02",
+   "nhom": "Giao khu vực biển",
+   "mota": "Hành lang cáp xuất tuyến nằm ngoài QĐ giao KVB",
+   "nguyennhan": "Ranh giới giao chỉ cho khảo sát khu vực turbine",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Đề nghị giao thêm KVB (NĐ 272 Đ9 k2) sớm",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "1.4.11",
+   "canhbao": "Kết quả giải đoán tuyến cáp",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SEA-03",
+   "nhom": "Giao khu vực biển",
+   "mota": "Diện tích thực hiện dự án vượt định mức 5 ha/MW",
+   "nguyennhan": "Bố trí turbine, wake",
+   "xs": 2,
+   "ah": 3,
+   "diem": 6,
+   "muc": "Thấp",
+   "bienphap": "Tối ưu layout; theo dõi định mức BCT công bố",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "4.4",
+   "canhbao": "Layout FEED",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SUR-01",
+   "nhom": "Khảo sát",
+   "mota": "Chậm lựa chọn nhà thầu khảo sát",
+   "nguyennhan": "Ít nhà thầu đủ năng lực trong nước; quy trình nội bộ",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Sơ tuyển từ Q1/2027; chuẩn bị HSMT song song GĐ0",
+   "phutrach": "Ban MS/ĐT",
+   "thoihan": "1.4.2",
+   "canhbao": "Số HSDT hợp lệ <2",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SUR-02",
+   "nhom": "Khảo sát",
+   "mota": "Gián đoạn dữ liệu FLS (hỏng thiết bị, bão)",
+   "nguyennhan": "Điều kiện biển; bảo dưỡng",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Thiết bị dự phòng; yêu cầu availability trong hợp đồng; QC hàng tháng",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.5.4–1.5.5",
+   "canhbao": "Data availability tháng <90% <CẦN_XÁC_MINH>",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SUR-03",
+   "nhom": "Khảo sát",
+   "mota": "Không thể thực hiện chiến dịch địa vật lý/địa kỹ thuật trong cửa sổ thời tiết",
+   "nguyennhan": "Gió mùa, bão",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Lập lịch theo Metocean; dự phòng ngày chờ trong hợp đồng",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.6.2; 1.7.2",
+   "canhbao": "Dự báo thời tiết xấu kéo dài",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SUR-04",
+   "nhom": "Khảo sát",
+   "mota": "Nhà thầu/tàu nước ngoài cần thủ tục cho phép",
+   "nguyennhan": "NĐ 41/2016 <CẦN_XÁC_MINH>",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Xác minh trước khi chấm thầu; ưu tiên tàu trong nước",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "1.4.5",
+   "canhbao": "Nhà thầu đề xuất tàu nước ngoài",
+   "anhhuongGang": "Có (có điều kiện)",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SUR-05",
+   "nhom": "Khảo sát",
+   "mota": "Không kịp giao nộp kết quả trong 60 ngày",
+   "nguyennhan": "Phân tích, thẩm tra dồn cuối kỳ",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Tư vấn thẩm tra lũy kế; khung báo cáo lập sẵn",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.9.5",
+   "canhbao": "Báo cáo tháng trễ",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-WND-01",
+   "nhom": "Tài nguyên gió",
+   "mota": "Sản lượng P50/P90 thấp hơn kỳ vọng",
+   "nguyennhan": "Tốc độ gió, wake, curtailment",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Đo ≥12 tháng; MCP dài hạn; thẩm tra độc lập",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.5.8",
+   "canhbao": "Tốc độ gió trung bình lũy kế thấp hơn dữ liệu tái phân tích",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-WND-02",
+   "nhom": "Tài nguyên gió",
+   "mota": "Rủi ro bão, gió cực trị vượt tiêu chuẩn turbine",
+   "nguyennhan": "Vị trí Nam Trung Bộ",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Phân tích extreme wind; chọn class turbine phù hợp",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.5.6; 4.5",
+   "canhbao": "Kết quả phân tích cực trị",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-GEO-01",
+   "nhom": "Địa chất",
+   "mota": "Điều kiện nền bất lợi, tăng chi phí móng",
+   "nguyennhan": "Trầm tích, đá, khí nông",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Khảo sát địa kỹ thuật đủ mật độ; đánh giá nhiều phương án móng",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.7.4",
+   "canhbao": "Kết quả CPT",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-GEO-02",
+   "nhom": "Địa chất",
+   "mota": "Phát hiện UXO, chướng ngại vật, di sản văn hóa",
+   "nguyennhan": "Lịch sử khu vực",
+   "xs": 2,
+   "ah": 3,
+   "diem": 6,
+   "muc": "Thấp",
+   "bienphap": "Khảo sát UXO; thông báo chính quyền khi phát hiện di sản (QĐ giao KVB Đ2 k6)",
+   "phutrach": "Ban ATMT",
+   "thoihan": "1.6.3",
+   "canhbao": "Dị thường từ tính",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-ENV-01",
+   "nhom": "Môi trường",
+   "mota": "Khu vực có giá trị đa dạng sinh học, tuyến di cư",
+   "nguyennhan": "Chồng lấn sinh cảnh",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "Baseline 12 tháng; điều chỉnh layout",
+   "phutrach": "Ban ATMT",
+   "thoihan": "1.8.4",
+   "canhbao": "Kết quả quan trắc chim, thú biển",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-ENV-02",
+   "nhom": "Môi trường",
+   "mota": "Thẩm định ĐTM kéo dài hoặc yêu cầu bổ sung",
+   "nguyennhan": "Khung ĐTM sau sửa đổi 2025",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Scoping sớm; tham vấn cơ quan thẩm định",
+   "phutrach": "Ban ATMT",
+   "thoihan": "4.8",
+   "canhbao": "Ý kiến hội đồng",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-ENV-03",
+   "nhom": "Môi trường",
+   "mota": "Xung đột sinh kế ngư dân",
+   "nguyennhan": "Ngư trường trong khu vực",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Khảo sát thủy sản; kế hoạch sinh kế, bồi thường",
+   "phutrach": "Ban ATMT",
+   "thoihan": "1.8.5; 4.9",
+   "canhbao": "Phản ánh của địa phương",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-MAR-01",
+   "nhom": "Hàng hải",
+   "mota": "Xung đột với luồng hàng hải, khu neo",
+   "nguyennhan": "Lưu lượng tàu",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "AIS; NRA; điều chỉnh layout",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "4.9; 5.1",
+   "canhbao": "Ý kiến Cảng vụ",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-MAR-02",
+   "nhom": "Hàng hải",
+   "mota": "Chồng lấn hoạt động, quy hoạch dầu khí hiện hữu và tương lai",
+   "nguyennhan": "QĐ giao KVB Đ2 k6 ưu tiên dầu khí; Luật Dầu khí 2026 Đ8 k2",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Lớp GIS dầu khí; phối hợp PVN",
+   "phutrach": "Ban PTKD",
+   "thoihan": "0.3.6",
+   "canhbao": "Kế hoạch đấu thầu lô mở",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-GRD-01",
+   "nhom": "Đấu nối",
+   "mota": "Điểm gom, lưới truyền tải chưa sẵn sàng",
+   "nguyennhan": "Tiến độ lưới; quy hoạch tỉnh",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Grid study sớm; làm việc đơn vị truyền tải; theo dõi KH thực hiện",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "2.8; 4.6",
+   "canhbao": "Danh mục lưới chậm",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-GRD-02",
+   "nhom": "Đấu nối",
+   "mota": "Curtailment cao",
+   "nguyennhan": "Nghẽn lưới",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Đưa curtailment vào EYA; điều khoản PPA",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "1.5.8; 4.14",
+   "canhbao": "Báo cáo vận hành HTĐ",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-TEC-01",
+   "nhom": "Công nghệ",
+   "mota": "Turbine thế hệ mới chưa được chứng minh ở điều kiện bão",
+   "nguyennhan": "Công nghệ",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "Yêu cầu chứng nhận type certificate phù hợp",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "4.5",
+   "canhbao": "—",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-TEC-02",
+   "nhom": "Công nghệ",
+   "mota": "Thiếu tàu lắp đặt, cảng phù hợp",
+   "nguyennhan": "Chuỗi cung ứng khu vực",
+   "xs": 4,
+   "ah": 5,
+   "diem": 20,
+   "muc": "Cao",
+   "bienphap": "Đặt chỗ tàu sớm; nghiên cứu cảng (2.9)",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "2.9; 5.7",
+   "canhbao": "Giá thuê tàu, lịch tàu",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-CAP-01",
+   "nhom": "CAPEX/OPEX",
+   "mota": "CAPEX vượt dự toán",
+   "nguyennhan": "Giá thép, tỷ giá, lạm phát",
+   "xs": 4,
+   "ah": 5,
+   "diem": 20,
+   "muc": "Cao",
+   "bienphap": "Contingency theo cấp ước tính; hợp đồng giá cố định một phần",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "4.13; 5.9",
+   "canhbao": "Chỉ số giá thép, báo giá OEM",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-CAP-02",
+   "nhom": "CAPEX/OPEX",
+   "mota": "OPEX cao hơn giả định",
+   "nguyennhan": "Chi phí tàu O&M, phụ tùng",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "Hợp đồng dịch vụ dài hạn; tối ưu cảng O&M",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "4.12",
+   "canhbao": "Báo giá O&M",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-PPA-01",
+   "nhom": "Giá điện, PPA",
+   "mota": "Giá điện trong khung giá không đủ bù chi phí",
+   "nguyennhan": "Khung giá BCT; NQ 253 Đ11 k4 <CẦN_XÁC_MINH>",
+   "xs": 4,
+   "ah": 5,
+   "diem": 20,
+   "muc": "Cao",
+   "bienphap": "Phân tích độ nhạy; kiến nghị cơ chế qua PVN",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "2.15; 4.14",
+   "canhbao": "Khung giá năm mới",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-PPA-02",
+   "nhom": "Giá điện, PPA",
+   "mota": "PPA chưa bankable (curtailment, thanh toán, chuyển đổi ngoại tệ)",
+   "nguyennhan": "Điều khoản mẫu",
+   "xs": 4,
+   "ah": 4,
+   "diem": 16,
+   "muc": "Cao",
+   "bienphap": "Đàm phán sớm; ý kiến bên cho vay",
+   "phutrach": "Ban PTKD",
+   "thoihan": "4.14",
+   "canhbao": "Ý kiến bên cho vay",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-FIN-01",
+   "nhom": "Thu xếp vốn",
+   "mota": "Không đạt cam kết tín dụng cho phần ≥80% vốn",
+   "nguyennhan": "Quy mô vốn lớn; hạn mức tín dụng",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Làm việc ngân hàng, ECA từ GĐ2",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "3.6; 5.10",
+   "canhbao": "Phản hồi term sheet",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-FIN-02",
+   "nhom": "Thu xếp vốn",
+   "mota": "Rủi ro tỷ giá, lãi suất",
+   "nguyennhan": "Vay ngoại tệ",
+   "xs": 4,
+   "ah": 4,
+   "diem": 16,
+   "muc": "Cao",
+   "bienphap": "Phòng ngừa rủi ro; cơ cấu vay",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "4.16",
+   "canhbao": "Biến động lãi suất",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-FIN-03",
+   "nhom": "Thu xếp vốn",
+   "mota": "Năng lực vốn chủ sở hữu của PVEP/liên danh",
+   "nguyennhan": "VCSH ≥20% tổng vốn (NĐ 272 Đ8 k1a)",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Kế hoạch vốn dài hạn; phân bổ tỷ lệ góp",
+   "phutrach": "Ban TCĐT",
+   "thoihan": "3.4",
+   "canhbao": "KH SXKD điều chỉnh",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-PAR-01",
+   "nhom": "Đối tác",
+   "mota": "Bất đồng giữa PVEP và đối tác về phạm vi, chi phí, quyền dữ liệu",
+   "nguyennhan": "TB 2755; lợi ích các bên",
+   "xs": 3,
+   "ah": 3,
+   "diem": 9,
+   "muc": "Trung bình",
+   "bienphap": "JDA rõ cơ chế quản trị, rút lui",
+   "phutrach": "Ban PTKD",
+   "thoihan": "1.4.1",
+   "canhbao": "Chậm ký JDA",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-PAR-02",
+   "nhom": "Đối tác",
+   "mota": "Đối tác nước ngoài không đáp ứng điều kiện NĐ 58 Đ28",
+   "nguyennhan": "Kinh nghiệm, tỷ lệ góp",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "KYC, thẩm định sớm",
+   "phutrach": "Ban CL&QTRR",
+   "thoihan": "3.3",
+   "canhbao": "—",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-CON-01",
+   "nhom": "Nhà thầu",
+   "mota": "Nhà thầu EPCI/OEM chậm tiến độ chế tạo",
+   "nguyennhan": "Năng lực chuỗi cung ứng",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "LD (bồi thường chậm); giám sát xưởng",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "6.2–6.5",
+   "canhbao": "Mốc FAT trễ",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-CON-02",
+   "nhom": "Nhà thầu",
+   "mota": "Nhà thầu khảo sát không đạt chất lượng dữ liệu",
+   "nguyennhan": "Năng lực, thiết bị",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "Sơ tuyển kỹ; KPI dữ liệu trong hợp đồng",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.4.2",
+   "canhbao": "Kết quả QC tháng đầu",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SCH-01",
+   "nhom": "Tiến độ",
+   "mota": "Chậm phê duyệt nội bộ qua nhiều cấp (PVEP, PVN)",
+   "nguyennhan": "Quy trình nhiều tầng",
+   "xs": 3,
+   "ah": 4,
+   "diem": 12,
+   "muc": "Trung bình",
+   "bienphap": "Lịch trình phê duyệt cố định; trình song song",
+   "phutrach": "Ban PTKD",
+   "thoihan": "Các GATE",
+   "canhbao": "Hồ sơ chờ >30 ngày",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-SCH-02",
+   "nhom": "Tiến độ",
+   "mota": "Trượt COD ra ngoài giai đoạn 2031–2035",
+   "nguyennhan": "Tích lũy trễ",
+   "xs": 3,
+   "ah": 5,
+   "diem": 15,
+   "muc": "Cao",
+   "bienphap": "Dự phòng tiến độ ~9 tháng; theo dõi đường găng hàng tháng",
+   "phutrach": "Ban PTKD",
+   "thoihan": "7.8",
+   "canhbao": "SPI <0,95 <CẦN_XÁC_MINH>",
+   "anhhuongGang": "Có",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-HSE-01",
+   "nhom": "HSE",
+   "mota": "Tai nạn trong khảo sát, thi công trên biển",
+   "nguyennhan": "Điều kiện biển",
+   "xs": 2,
+   "ah": 5,
+   "diem": 10,
+   "muc": "Trung bình",
+   "bienphap": "HSE Plan; ERP; đánh giá nhà thầu",
+   "phutrach": "Ban ATMT",
+   "thoihan": "Xuyên suốt",
+   "canhbao": "Near-miss",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-HSE-02",
+   "nhom": "HSE",
+   "mota": "Sự cố tràn dầu từ tàu",
+   "nguyennhan": "Hoạt động tàu",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "Phương án ứng phó; bảo hiểm (QĐ giao KVB Đ2 k7)",
+   "phutrach": "Ban ATMT",
+   "thoihan": "1.4.9",
+   "canhbao": "—",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  },
+  {
+   "ma": "R-DAT-01",
+   "nhom": "Dữ liệu",
+   "mota": "Lộ dữ liệu mật hoặc chia sẻ trái quy định",
+   "nguyennhan": "NĐ 58 Đ27 k6; QĐ giao KVB Đ2 k12",
+   "xs": 2,
+   "ah": 4,
+   "diem": 8,
+   "muc": "Trung bình",
+   "bienphap": "Data Plan; phân quyền; cam kết bảo mật",
+   "phutrach": "Ban Kỹ thuật",
+   "thoihan": "1.3.9",
+   "canhbao": "Yêu cầu truy cập ngoài danh sách",
+   "anhhuongGang": "Không",
+   "tt": "Mở"
+  }
+ ],
+ "ruiRoNTB1": [
+  "R-LEG-01",
+  "R-LEG-02",
+  "R-SEA-01",
+  "R-SUR-01",
+  "R-LEG-04",
+  "R-GRD-01",
+  "R-PPA-01",
+  "R-TEC-02"
+ ],
+ "gateBuoc": {
+  "GATE 0": 2,
+  "GATE 1": 3,
+  "GATE 2": 3,
+  "GATE 3": 4,
+  "GATE 4": 5,
+  "GATE 5": 6,
+  "GATE 6": 7,
+  "GATE 7": 7,
+  "GATE 8": 8
+ },
+ "quocTe": [
+  {
+   "qg": "Vương quốc Anh",
+   "co": "UK",
+   "mohinh": "Nhà phát triển dẫn dắt (developer-led): cho thuê đáy biển theo vòng, nhà phát triển tự khảo sát, xin chấp thuận và đến FID",
+   "baiHoc": "Tách bạch các cổng phát triển – chấp thuận – FID; quản trị bằng SPV ngay từ khi chuyển sang bước đầu tư.",
+   "nguon": [
+    {
+     "t": "Guide to an offshore wind farm (The Crown Estate, ORE Catapult, BVG Associates, 2019)",
+     "u": "https://www.thecrownestate.co.uk/media/2861/guide-to-offshore-wind-farm-2019.pdf"
+    },
+    {
+     "t": "Guide to a Floating Offshore Wind Farm – Development and project management",
+     "u": "https://guidetofloatingoffshorewind.com/guide/p-development-and-project-management/"
+    },
+    {
+     "t": "Can we really build a windfarm in two years? (UK Gov – Marine developments blog, 2024)",
+     "u": "https://marinedevelopments.blog.gov.uk/2024/09/09/can-we-really-build-a-windfarm-in-two-years"
+    }
+   ],
+   "diem": [
+    "Hướng dẫn của BVG Associates cho The Crown Estate và ORE Catapult mô tả vòng đời gồm phát triển và quản lý dự án, tuabin, hạng mục BOP, lắp đặt và chạy thử, vận hành bảo dưỡng, tháo dỡ; nhà phát triển thường lập SPV để quản lý thiết kế và xin các chấp thuận.",
+    "Thời gian từ khi xem xét địa điểm đến FID tại Anh thường từ 4 đến 7 năm (theo Guide to a Floating Offshore Wind Farm)."
+   ]
+  },
+  {
+   "qg": "Hà Lan",
+   "co": "NL",
+   "mohinh": "Nhà nước khảo sát trước (government-led site data): RVO thu thập dữ liệu site rồi mới tổ chức đấu thầu cấp phép",
+   "baiHoc": "Gần với cơ chế DNNN 100% vốn khảo sát trước khi lựa chọn NĐT của Việt Nam: chất lượng và khả năng sử dụng (bankability) của bộ dữ liệu khảo sát quyết định giá trị của quyền phát triển.",
+   "nguon": [
+    {
+     "t": "RVO – How does awarding a permit for an offshore wind farm work?",
+     "u": "https://english.rvo.nl/topics/windenergie-op-zee/how-does-awarding-permit-offshore-wind-farm-work"
+    },
+    {
+     "t": "RVO – Project and Site Description Nederwiek I-A (2025)",
+     "u": "https://offshorewind.rvo.nl/file/download/ecc2486b-f8a7-40a2-a8a5-d26f480342c3/nwi-a_20250715_psd_v8_wcag.pdf"
+    },
+    {
+     "t": "TED – RVO site characterisation notice (2023)",
+     "u": "https://ted.europa.eu/en/notice/391733-2023/pdf"
+    }
+   ],
+   "diem": [
+    "Cơ quan RVO được giao chuẩn bị và thu thập toàn bộ dữ liệu đặc trưng site để nhà phát triển lập hồ sơ dự thầu cạnh tranh.",
+    "Mục tiêu của khảo sát do Nhà nước thực hiện là giảm rủi ro cho nhà phát triển và qua đó giảm giá dự thầu."
+   ]
+  },
+  {
+   "qg": "Đan Mạch",
+   "co": "DK",
+   "mohinh": "Một cửa (one-stop-shop): Cơ quan Năng lượng Đan Mạch (DEA) lập kế hoạch, cấp phép và điều phối các cơ quan khác",
+   "baiHoc": "Master Plan nên có ma trận thủ tục theo từng cơ quan và lịch lấy ý kiến liên ngành, vì Việt Nam chưa có cơ chế một cửa cho ĐGNK.",
+   "nguon": [
+    {
+     "t": "Danish Energy Agency – The DEA as a one-stop-shop authority (2020)",
+     "u": "https://ens.dk/media/6366/download"
+    },
+    {
+     "t": "Danish Energy Agency – Procedures and permits for offshore wind parks",
+     "u": "https://ens.dk/en/node/267"
+    }
+   ],
+   "diem": [
+    "Các giấy phép chính (khảo sát sơ bộ, xây dựng, sản xuất điện) do DEA cấp lần lượt theo tiến trình dự án; DEA là đầu mối duy nhất với nhà phát triển.",
+    "Trước hạn đấu thầu, DEA phối hợp Energinet (đơn vị vận hành truyền tải) thực hiện đánh giá môi trường chiến lược và khảo sát sơ bộ từng site."
+   ]
+  },
+  {
+   "qg": "Nhật Bản",
+   "co": "JP",
+   "mohinh": "Mô hình tập trung (centralized): JOGMEC khảo sát gió, đáy biển thay cho các nhà phát triển trước khi đấu thầu",
+   "baiHoc": "Gần với vai trò PVN được giao khảo sát NTB1: cần quy định rõ quyền sử dụng, chia sẻ dữ liệu cho đối tác và nhà đầu tư (NĐ 58 Đ27 k6).",
+   "nguon": [
+    {
+     "t": "Renewable Energy Institute – Realizing a Centralized System (2024)",
+     "u": "https://www.renewable-ei.org/en/activities/reports/20240228.php"
+    },
+    {
+     "t": "Windtech International – Japan introduces government-led marine surveys",
+     "u": "https://www.windtech-international.com/industry-news/japan-introduces-government-led-marine-surveys-to-support-offshore-wind-development"
+    }
+   ],
+   "diem": [
+    "Nhà nước giữ vai trò trung tâm trong điều phối, cấp phép, thu thập và cung cấp dữ liệu vùng biển.",
+    "JOGMEC thực hiện khảo sát biển cho tất cả nhà phát triển tiềm năng tại các khu vực được chọn, tránh khảo sát trùng lặp."
+   ]
+  },
+  {
+   "qg": "Australia",
+   "co": "AU",
+   "mohinh": "Hai tầng giấy phép: giấy phép khả thi (feasibility licence) rồi giấy phép thương mại (commercial licence)",
+   "baiHoc": "Tương tự cấu trúc “quyền khảo sát ≠ quyền đầu tư” của Việt Nam; Master Plan PVEP đã tách GATE 0–2 (khảo sát) khỏi GATE 4 (tư cách nhà đầu tư).",
+   "nguon": [
+    {
+     "t": "Australian Government – Offshore Electricity Infrastructure Licence",
+     "u": "https://ablis.business.gov.au/service/ag/offshore-electricity-infrastructure-licence/47711"
+    },
+    {
+     "t": "NOPTA – Offshore electricity infrastructure regulatory process map",
+     "u": "https://www.nopta.gov.au/_documents/oei/Offshore-electricity-infrastructure-framework-regulatory-process-map.pdf"
+    },
+    {
+     "t": "Ashurst – Offshore wind: new framework for offshore electricity infrastructure (2021)",
+     "u": "https://ashurst.com/en/insights/offshore-wind-new-framework-for-offshore-electricity-infrastructure"
+    }
+   ],
+   "diem": [
+    "Giấy phép khả thi cho phép đánh giá tính khả thi của dự án trong tối đa 7 năm; giấy phép thương mại tối đa 40 năm.",
+    "Chỉ người giữ giấy phép khả thi mới được nộp đơn xin giấy phép thương mại; cấp giấy phép khả thi không bảo đảm được cấp giấy phép thương mại."
+   ]
+  },
+  {
+   "qg": "Hàn Quốc",
+   "co": "KR",
+   "mohinh": "Nhà phát triển dẫn dắt, nhiều giấy phép riêng rẽ",
+   "baiHoc": "Yếu tố quốc phòng – an ninh cần được sàng lọc ngay từ GĐ0 (Master Plan PVEP đã đưa vào 7 tiêu chí sàng lọc).",
+   "nguon": [
+    {
+     "t": "Guide to a Floating Offshore Wind Farm (Asia) – Development and project management",
+     "u": "https://asia.guidetofloatingoffshorewind.com/guide/p-development-and-project-management/"
+    }
+   ],
+   "diem": [
+    "Quá trình phát triển từ chọn site đến FID tại Hàn Quốc thường khoảng 5 đến 7 năm.",
+    "Vị trí và chiều cao tuabin bị giới hạn bởi quy định bảo vệ căn cứ, công trình quân sự; các giấy phép này tách riêng khỏi phê duyệt trang trại gió."
+   ]
+  },
+  {
+   "qg": "Ngân hàng Thế giới – Việt Nam",
+   "co": "WB",
+   "mohinh": "Khuyến nghị lộ trình và khung pháp lý cho Việt Nam",
+   "baiHoc": "Theo dõi khung giá phát điện và cơ chế PPA như rủi ro đường găng (R-PPA-01) ngay từ GĐ0.",
+   "nguon": [
+    {
+     "t": "World Bank – Offshore Wind Roadmap for Vietnam (2021)",
+     "u": "https://esmap.org/offshore-wind-devprogram_wind-roadmap-for-vietnam"
+    },
+    {
+     "t": "World Bank – Advancing Offshore Wind in Viet Nam (07/2025)",
+     "u": "https://www.worldbank.org/en/news/press-release/2025/07/08/advancing-offshore-wind-in-viet-nam-world-bank-group-outlines-key-recommendations-for-private-sector-led-projects"
+    }
+   ],
+   "diem": [
+    "Lộ trình ĐGNK cho Việt Nam (2021) của Nhóm Ngân hàng Thế giới phân tích tiềm năng theo các kịch bản tăng trưởng khác nhau.",
+    "Báo cáo 2025 đưa khuyến nghị cho dự án do khu vực tư nhân dẫn dắt; trong đó có rà soát quy trình cấp phép cho phát triển, xây dựng, vận hành và rà soát cơ chế điều chỉnh giá PPA."
+   ]
+  }
+ ]
+}
