@@ -1,6 +1,6 @@
 # Hướng dẫn đưa Dashboard Master Plan ĐGNK lên GitHub Pages
 
-Áp dụng cho gói `pvep-masterplan-dgnk-v2.1.zip`. Thực hiện hoàn toàn trên trình duyệt (Chrome hoặc Edge), không cần cài Git. Thời gian khoảng 15 phút.
+Áp dụng cho gói `pvep-masterplan-dgnk-v2.2.zip`. Thực hiện hoàn toàn trên trình duyệt (Chrome hoặc Edge), không cần cài Git. Thời gian khoảng 15 phút.
 
 ## 1. Chuẩn bị
 
@@ -30,7 +30,7 @@ Truy cập https://github.com, chọn **Sign in** (hoặc **Sign up** nếu chư
 2. Mở thư mục `pvep-masterplan-dgnk` trên máy, chọn **toàn bộ nội dung bên trong** (`index.html`, `.nojekyll`, `README.md`, `HUONG_DAN_GITHUB.md`, thư mục `tools`), kéo thả vào khung tải lên.
    - Kéo thả nội dung bên trong, **không** kéo cả thư mục ngoài; nếu kéo cả thư mục, `index.html` sẽ nằm trong thư mục con và trang báo lỗi 404.
    - Nút *choose your files* không chọn được thư mục; muốn tải thư mục `tools` phải kéo thả.
-3. Chờ thanh tải lên chạy xong, cuộn xuống ô **Commit changes**, ghi `Dashboard v2.1`, bấm **Commit changes**.
+3. Chờ thanh tải lên chạy xong, cuộn xuống ô **Commit changes**, ghi `Dashboard v2.2`, bấm **Commit changes**.
 4. Kiểm tra: trang repository hiện `index.html` ngay ở danh sách gốc (cùng cấp với `README.md`).
 
 ## 5. Bật GitHub Pages
@@ -50,12 +50,12 @@ Mở đường dẫn trên điện thoại và máy tính, kiểm tra:
 - [ ] Nút **NTB1 / Khung chung** chuyển đổi được;
 - [ ] Tab **Hành trình**: con tàu chạy, nút *Phát hành trình* hoạt động;
 - [ ] Bấm một nhãn điều khoản (chấm xanh): cửa sổ nguyên văn mở ra, khoản được dẫn chiếu tô vàng;
-- [ ] Tab **Văn bản & biểu mẫu**: nút *Tải khung (.doc)* tải được tệp;
+- [ ] Tab **Văn bản & biểu mẫu**: nút *Tải mẫu chính thức (.doc)* (Mẫu 01 TT 79) và *Tải khung hồ sơ (.doc)* tải được tệp;
 - [ ] Không có thanh cuộn ngang trên điện thoại.
 
 Có thể gắn đường dẫn vào màn hình chính điện thoại: Safari → Chia sẻ → *Thêm vào MH chính*; Chrome Android → menu ⋮ → *Thêm vào màn hình chính*.
 
-## 7. Cập nhật phiên bản mới
+## 7. Cập nhật phiên bản mới (ví dụ từ v2.1 lên v2.2)
 
 1. Vào repository → **Add file** → **Upload files**.
 2. Kéo thả tệp `index.html` mới (và các tệp khác nếu có thay đổi). GitHub tự ghi đè tệp cùng tên.

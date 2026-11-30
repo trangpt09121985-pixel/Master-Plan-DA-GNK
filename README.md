@@ -1,4 +1,4 @@
-# Dashboard Master Plan Điện gió ngoài khơi – PVEP (v2.1)
+# Dashboard Master Plan Điện gió ngoài khơi – PVEP (v2.2)
 
 Dashboard trực quan quy trình phát triển dự án điện gió ngoài khơi (ĐGNK) của PVEP theo kế hoạch triển khai 10 bước của Petrovietnam.
 Đơn vị lập: Ban Phát triển và Kinh doanh Sản phẩm mới – PVEP.
@@ -48,13 +48,13 @@ Nút **NTB1 / Khung chung**:
 ## Dẫn chiếu điều khoản
 
 - Mọi nhãn điều khoản là nút bấm. **Chấm xanh**: mở cửa sổ đọc nguyên văn điều đó ngay trong dashboard, khoản/điểm được dẫn chiếu tô vàng; có nút mở văn bản gốc và sao chép trích dẫn.
-- Nguyên văn trích từ bộ tài liệu dự án: Luật Điện lực 61/2024 (Điều 26–29, 31, 44), NĐ 58/2025 (Điều 25–30, bản gốc chưa cập nhật NĐ 243/2026), NQ 253/2025 (Điều 10–12, 16), Luật Đầu tư 143/2025 (Điều 24, 25, 29, 33).
-- **Chấm xám**: bộ tài liệu chưa có bản chữ (Luật BVMT là bản quét; NĐ 11/2021, NĐ 272/2026, TT 79/2025 chưa có toàn văn); cửa sổ ghi rõ tình trạng và mở liên kết văn bản.
+- Nguyên văn 39 điều trích từ bộ tài liệu dự án: Luật Điện lực 61/2024 (Điều 26–29, 31, 44), NĐ 58/2025 (Điều 25–30, bản gốc chưa cập nhật NĐ 243/2026), NQ 253/2025 (Điều 10–12, 16), Luật Đầu tư 143/2025 (Điều 24, 25, 29, 33), TT 79/2025 (Điều 3–6), NĐ 272/2026 (Điều 5–8, 10, 13; bản quét đã nhận dạng chữ), Luật BVMT 72/2020 (Điều 30–32, 34, 39, 43; văn bản gốc), Luật Xây dựng 135/2025 (Điều 23, 24, 43).
+- **Chấm xám**: bộ tài liệu chưa có bản chữ (hiện còn NĐ 11/2021 và các văn bản chỉ có liên kết tra cứu); cửa sổ ghi rõ tình trạng và mở liên kết văn bản.
 - Liên kết thuvienphapluat.vn có kèm `#dieu_N`; nếu trang không tự cuộn tới điều, dùng nội dung trích trong dashboard. Một số trang yêu cầu tài khoản.
 
 ## Biểu mẫu
 
-- **Có mẫu quy định** (Mẫu 01, 05 – NĐ 11/2021): bộ tài liệu chưa có bản mẫu, nút mở văn bản gốc để tải phụ lục.
+- **Có mẫu quy định**: Mẫu số 01 TT 79/2025 (đơn đề nghị khảo sát kèm bảng tọa độ VN-2000) có nút **Tải mẫu chính thức (.doc)**; Mẫu 01, 05 NĐ 11/2021 chưa có trong bộ tài liệu, nút mở văn bản gốc để tải phụ lục.
 - **Có thành phần hồ sơ theo quy định**: khung hồ sơ liệt kê thành phần rút từ văn bản pháp luật, mỗi mục gắn điều khoản; số hiệu mẫu ghi <CẦN_XÁC_MINH>.
 - **Không có mẫu quy định**: khung gợi ý do Ban lập, ghi rõ không phải biểu mẫu nhà nước.
 - Nút **Tải khung (.doc)** tạo tệp Word gồm bảng TT – Nội dung – Căn cứ – Đầu mối – Tình trạng để giao việc.
@@ -74,6 +74,7 @@ Trường chính: `baselines.ntb1.buocHienTai` và `tienDoBuoc` (bước đang t
 
 ## Lịch sử phiên bản
 
+- **v2.2 (30/11/2026):** Bổ sung nguyên văn TT 79/2025, NĐ 272/2026, Luật BVMT, Luật Xây dựng 2025 (tổng 39 điều); Mẫu số 01 TT 79 tải được dạng Word; sửa căn cứ thành phần hồ sơ khảo sát từ “TT 79 Điều 2” thành Điều 3; khung hồ sơ CTĐT theo NĐ 272 Điều 7 khoản 3, Điều 8, Điều 10; khung hồ sơ ĐTM theo Luật BVMT Điều 31, 32, 34; Pre-FS/FS theo Luật Xây dựng Điều 23 khoản 5, Điều 24; miễn giấy phép xây dựng công trình trên biển (Luật Xây dựng Điều 43 khoản 2 điểm d); thời hạn thủ tục giao khảo sát theo TT 79 Điều 4.
 - **v2.1 (27/11/2026):** Thêm phân hệ Hành trình dự án (bản đồ 10 trạm, con tàu theo vị trí thực tế NTB1/Khung chung) và bản thu nhỏ trên Tổng quan; điều khoản mở nguyên văn trong dashboard, tô khoản/điểm được dẫn chiếu; tìm kiếm trong điều khoản; khung hồ sơ và nút tải .doc cho 12 biểu mẫu; bổ sung căn cứ (NĐ 58 Điều 25 k1 điểm a cho mốc CTĐT trước 01/01/2031; Luật Đầu tư Điều 24 k10, 25 k3; Luật Điện lực Điều 31, 44); thanh điều hướng dưới: Tổng quan · Hành trình · Thủ tục · Tiến độ · Thêm.
 - **v2.0 (27/11/2026):** Quy trình 10 bước theo slide Petrovietnam; phân biệt NTB1 (đã có QĐ 138) và Khung chung (từ đầu dự án); logo và bộ màu theo brand kit PVEP; bỏ dải cảnh báo đầu trang; thay Ban Pháp chế bằng Ban Chiến lược và Quản trị rủi ro; bỏ Kịch bản A, chỉ giữ một luồng thủ tục; liên kết điều khoản và danh mục biểu mẫu; rút gọn nội dung.
 - **v1.0 (26/11/2026):** Phiên bản đầu.

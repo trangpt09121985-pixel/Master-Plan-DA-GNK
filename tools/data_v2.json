@@ -2,8 +2,8 @@
  "meta": {
   "tieuDe": "Master Plan Điện gió ngoài khơi",
   "donVi": "Ban Phát triển và Kinh doanh Sản phẩm mới – Tổng Công ty Thăm dò Khai thác Dầu khí (PVEP)",
-  "phienBan": "v2.1",
-  "ngayCapNhat": "2026-11-27",
+  "phienBan": "v2.2",
+  "ngayCapNhat": "2026-11-30",
   "nguon": [
    "Slide PVN “Các giai đoạn phát triển 1 dự án ĐGNK” – Kế hoạch triển khai ĐGNK",
    "QĐ 138/QĐ-BNNMT ngày 14/01/2026 giao khu vực biển khảo sát Nam Trung Bộ 1 cho Petrovietnam",
@@ -140,7 +140,7 @@
    "url": "https://thuvienphapluat.vn/page/tim-van-ban.aspx?keyword=135%2F2025%2FQH15",
    "anchor": false,
    "nhom": "Luật",
-   "note": "Liên kết tra cứu"
+   "note": "Liên kết tra cứu; nguyên văn điều khoản có trong dashboard"
   },
   "BLHH": {
    "ten": "Bộ luật Hàng hải số 95/2015/QH13",
@@ -195,38 +195,63 @@
    "ds": []
   },
   "TT79HS": {
-   "ten": "Đơn đề nghị thực hiện khảo sát ĐGNK và báo cáo thuyết minh",
-   "tt": "tp",
+   "ten": "Đơn đề nghị thực hiện khảo sát ĐGNK (Mẫu số 01) và báo cáo thuyết minh",
+   "tt": "co",
    "vb": "TT79",
-   "d": 2,
-   "ghi": "Thành phần hồ sơ tại Điều 2 TT 79/2025; số hiệu mẫu tại phụ lục <CẦN_XÁC_MINH>; TT 79 hết hiệu lực 01/3/2027",
-   "kl": "gy",
+   "d": 3,
+   "ghi": "Mẫu số 01 kèm bảng tọa độ điểm góc VN-2000 tại Phụ lục TT 79/2025; thành phần hồ sơ tại Điều 3. TT 79 hết hiệu lực từ 01/3/2027",
+   "kl": "pl",
    "ds": [
     [
-     "Đơn đề nghị thực hiện khảo sát và giao khu vực biển (theo mẫu phụ lục TT 79/2025 hoặc văn bản thay thế <CẦN_XÁC_MINH>)",
-     ""
+     "Đơn đề nghị thực hiện khảo sát trước khi lựa chọn nhà đầu tư theo Mẫu số 01 (kèm bảng tọa độ điểm góc VN-2000)",
+     "TT79.3"
     ],
     [
-     "Đề án khảo sát rõ ràng, khả thi; quy mô công suất và khu vực biển thuộc quy hoạch điện",
-     "ND58.26"
+     "Bản sao tài liệu chứng minh doanh nghiệp 100% vốn Nhà nước",
+     "TT79.3"
     ],
     [
-     "Sơ đồ, tọa độ khu vực biển; diện tích khảo sát tối đa 20 ha/01 MW",
-     "ND58.27"
+     "Báo cáo thuyết minh: khu vực, tên, quy mô công suất dự án; mục tiêu khảo sát",
+     "TT79.3"
     ],
     [
-     "Năng lực tài chính hoặc thỏa thuận hợp tác với tổ chức có năng lực khảo sát",
-     "ND58.26"
+     "Vị trí, phạm vi, diện tích khu vực biển; sơ đồ; danh mục điểm góc VN-2000 (tối đa 20 ha/01 MW)",
+     "TT79.3"
     ],
     [
-     "Cam kết không yêu cầu hoàn trả kinh phí trong mọi trường hợp",
-     "ND58.26"
+     "Nội dung khảo sát theo NĐ 58 Điều 27 khoản 1; phương pháp, kế hoạch, số lượng mẫu, vị trí, tần suất, thời gian",
+     "TT79.3"
     ],
     [
-     "Cam kết sử dụng nhân lực, hàng hóa, dịch vụ trong nước; tuân thủ quốc phòng, an ninh, môi trường",
-     "ND58.26"
+     "Nguồn lực (nhân lực, thiết bị, phương tiện, công nghệ); tiến độ từng giai đoạn",
+     "TT79.3"
+    ],
+    [
+     "Nguồn vốn và phương án bố trí vốn khảo sát",
+     "TT79.3"
+    ],
+    [
+     "Đánh giá sơ bộ ảnh hưởng tới quốc phòng, an ninh, môi trường, hàng hải, thủy sản; biện pháp an toàn, phối hợp",
+     "TT79.3"
+    ],
+    [
+     "Phương án quản lý, bảo mật, cung cấp dữ liệu; cam kết không chiếm giữ khu vực biển",
+     "TT79.3"
+    ],
+    [
+     "Tài liệu chứng minh vốn chủ sở hữu ≥ 01 tỷ đồng/MW (BCTC kiểm toán 02 năm, cam kết công ty mẹ hoặc tài liệu khác), nộp kèm hồ sơ giao khu vực biển",
+     "ND272.5"
+    ],
+    [
+     "Nộp đồng thời với hồ sơ giao khu vực biển: chỉ cần Đơn (Mẫu 01) và bản sao tài liệu chứng minh DN 100% vốn Nhà nước",
+     "TT79.3"
     ]
-   ]
+   ],
+   "mau": {
+    "ten": "Mẫu số 01 – Đơn đề nghị thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư",
+    "nguon": "Phụ lục Thông tư 79/2025/TT-BNNMT ngày 31/12/2025",
+    "html": "<p style=\"text-align:center\"><b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br><b>Độc lập - Tự do - Hạnh phúc</b><br>---------------</p>\n<p style=\"text-align:right\"><i>……, ngày … tháng … năm ……</i></p>\n<p style=\"text-align:center\"><b>ĐƠN ĐỀ NGHỊ THỰC HIỆN KHẢO SÁT DỰ ÁN ĐIỆN GIÓ NGOÀI KHƠI TRƯỚC KHI LỰA CHỌN NHÀ ĐẦU TƯ</b></p>\n<p style=\"text-align:center\">Kính gửi: Bộ Nông nghiệp và Môi trường</p>\n<p>Tên doanh nghiệp ………………………………………………………...</p>\n<p>Trụ sở/địa chỉ tại: …………………………………………………………</p>\n<p>Điện thoại: ………………………. Fax: …………………………………</p>\n<p>Quyết định thành lập số...., ngày ... tháng ... năm ... hoặc Giấy chứng nhận đăng ký doanh nghiệp, mã doanh nghiệp số ... cấp ngày ... tháng … năm ...; thay đổi lần ... (nếu thay đổi) ngày ... tháng … năm … hoặc Đăng ký kinh doanh số ... ngày ... tháng ... năm ...</p>\n<p>Đề nghị được thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư theo quy định tại điểm a khoản 2 Điều 27 Luật Điện lực năm 2024.</p>\n<p>(Tên tổ chức) cam đoan bố trí vốn thực hiện khảo sát dự án điện gió ngoài khơi và tự chịu trách nhiệm trước pháp luật, cơ quan nhà nước có thẩm quyền trong việc bố trí, quản lý vốn thực hiện khảo sát dự án điện gió ngoài khơi theo đúng các quy định của pháp luật; cam kết thực hiện đúng các quy định của pháp luật về điện lực và các quy định của pháp luật có liên quan trong quá trình thực hiện khảo sát dự án điện gió ngoài khơi.</p>\n<p style=\"text-align:right\"><b>DOANH NGHIỆP LÀM ĐƠN</b><br><i>(Ký tên; đóng dấu)</i></p>\n<br style=\"page-break-before:always\">\n<p style=\"text-align:center\"><b>TỌA ĐỘ CÁC ĐIỂM GÓC CỦA KHU VỰC BIỂN ĐỀ NGHỊ THỰC HIỆN KHẢO SÁT DỰ ÁN ĐIỆN GIÓ NGOÀI KHƠI</b><br><i>(Kèm theo đơn đề nghị thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư của….)</i></p>\n<table><tr><th rowspan=\"2\">Tên điểm</th><th colspan=\"2\">Hệ tọa độ VN 2000<br>Kinh tuyến trục… múi chiếu…</th><th rowspan=\"2\">Ghi chú</th></tr><tr><th>X (m)</th><th>Y (m)</th></tr>\n<tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>…</td><td></td><td></td><td></td></tr><tr><td>n</td><td></td><td></td><td></td></tr></table>\n<p>Địa điểm tại khu vực biển tỉnh….</p><p>Diện tích của khu vực biển: (ha)</p><p>Độ sâu dự kiến sử dụng: (m)</p><p>Độ cao dự kiến sử dụng: (m)</p>\n<p><i>Ghi chú:</i><br>(1) Độ cao, độ sâu khu vực biển so với mặt nước biển trung bình.<br>(2) Các tọa độ vuông góc, diện tích, độ sâu, độ cao được ghi chính xác sau dấu phẩy 2 chữ số.</p>"
+   }
   },
   "KQKS": {
    "ten": "Hồ sơ giao nộp kết quả khảo sát (01 bộ giấy + 01 bộ điện tử)",
@@ -266,8 +291,8 @@
    "ten": "Hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án ĐGNK",
    "tt": "tp",
    "vb": "ND272",
-   "d": 10,
-   "ghi": "Thành phần theo NĐ 272 Điều 10 và pháp luật đầu tư; mẫu văn bản đề nghị theo văn bản hướng dẫn Luật Đầu tư 2025 <CẦN_XÁC_MINH>",
+   "d": 7,
+   "ghi": "Hồ sơ theo pháp luật đầu tư, bổ sung nội dung chủ yếu tại NĐ 272 Điều 7 khoản 3 (dự án vận hành 2031–2035). NĐ 272 không ban hành mẫu hồ sơ ĐGNK; mẫu văn bản đề nghị theo văn bản hướng dẫn Luật Đầu tư 2025 <CẦN_XÁC_MINH>",
    "kl": "pl",
    "ds": [
     [
@@ -279,12 +304,24 @@
      "NQ253.11"
     ],
     [
-     "Các nội dung khác theo quy định của Chính phủ (NĐ 272/2026 Điều 10 <CẦN_XÁC_MINH>)",
-     "NQ253.11"
+     "Số liệu thực tế hiện trường tại khu vực biển được giao khảo sát: gió, địa hình, địa chất, khí tượng hải văn, hải dương học; dự kiến cảng vận chuyển thiết bị",
+     "ND272.7"
+    ],
+    [
+     "Sơ bộ phương án đấu nối; đề xuất mốc tiến độ: phê duyệt dự án, khởi công công trình chính, vận hành",
+     "ND272.7"
+    ],
+    [
+     "Điều kiện doanh nghiệp: vốn chủ sở hữu ≥ 20% tổng vốn đầu tư + cam kết cho vay phần còn lại; tỷ lệ góp vốn tối thiểu 5% (trong nước) / 15% (nước ngoài)",
+     "ND272.8"
+    ],
+    [
+     "UBND tỉnh chỉ tiếp nhận hồ sơ khi đã có kết quả khảo sát hiện trường",
+     "ND272.10"
     ],
     [
      "Dự kiến vị trí, tọa độ, diện tích khu vực biển sử dụng (thay tài liệu quyền sử dụng địa điểm)",
-     "LDL.28"
+     "ND272.7"
     ],
     [
      "Dự kiến thời gian sử dụng khu vực biển",
@@ -305,9 +342,34 @@
    "tt": "tp",
    "vb": "LBVMT",
    "d": 34,
-   "ghi": "Mẫu tại phụ lục NĐ 08/2022/NĐ-CP (đã sửa đổi) <CẦN_XÁC_MINH số mẫu>. Bộ tài liệu dự án chưa có bản mẫu.",
-   "kl": "mau",
-   "ds": []
+   "ghi": "Thành phần hồ sơ tại Luật BVMT Điều 34 khoản 1; nội dung báo cáo tại Điều 32. Biểu mẫu do Bộ trưởng Bộ TN&MT (nay Bộ NN&MT) quy định (Điều 34 khoản 11) – bản mẫu chưa có trong bộ tài liệu <CẦN_BỔ_SUNG>",
+   "kl": "pl",
+   "ds": [
+    [
+     "Văn bản đề nghị thẩm định báo cáo đánh giá tác động môi trường",
+     "LBVMT.34"
+    ],
+    [
+     "Báo cáo đánh giá tác động môi trường (nội dung theo Điều 32: xuất xứ dự án, hiện trạng, dự báo tác động, biện pháp giảm thiểu, chương trình giám sát, kết quả tham vấn, cam kết)",
+     "LBVMT.32"
+    ],
+    [
+     "Báo cáo nghiên cứu khả thi hoặc tài liệu tương đương",
+     "LBVMT.34"
+    ],
+    [
+     "ĐTM thực hiện đồng thời với lập FS; mỗi dự án lập một báo cáo ĐTM",
+     "LBVMT.31"
+    ],
+    [
+     "Được trình đồng thời với hồ sơ thẩm định FS, bảo đảm trước khi có kết luận thẩm định FS",
+     "LBVMT.34"
+    ],
+    [
+     "Thời hạn thẩm định: ≤45 ngày (nhóm I) / ≤30 ngày (nhóm II); phê duyệt ≤20 ngày sau khi nhận báo cáo hoàn chỉnh",
+     "LBVMT.34"
+    ]
+   ]
   },
   "GPDL": {
    "ten": "Hồ sơ cấp giấy phép hoạt động điện lực (phát điện)",
@@ -336,6 +398,10 @@
     [
      "Hồ sơ theo mẫu tại NĐ 61/2025/NĐ-CP <CẦN_XÁC_MINH số mẫu>",
      ""
+    ],
+    [
+     "Giấy phép môi trường (nếu thuộc đối tượng Điều 39 Luật BVMT): văn bản đề nghị, báo cáo đề xuất, tài liệu pháp lý và kỹ thuật",
+     "LBVMT.43"
     ]
    ]
   },
@@ -523,8 +589,12 @@
    "kl": "gy",
    "ds": [
     [
-     "Nội dung báo cáo nghiên cứu tiền khả thi theo pháp luật xây dựng <CẦN_XÁC_MINH điều khoản Luật Xây dựng 2025>",
-     "NQ253.11"
+     "Pre-FS: NQ 253 Điều 11 khoản 1 yêu cầu nội dung theo pháp luật xây dựng; Luật Xây dựng 2025 Điều 23 khoản 5 dẫn chiếu việc lập, thẩm định Pre-FS sang pháp luật về đầu tư",
+     "LXD.23"
+    ],
+    [
+     "FS: phần thuyết minh (sự cần thiết, mục tiêu, địa điểm, quy mô; tính khả thi; tổng mức đầu tư, nguồn vốn; tác động; chủ đầu tư, tiến độ) và thiết kế cơ sở hoặc FEED",
+     "LXD.24"
     ],
     [
      "Sự cần thiết, quy mô công suất, phương án bố trí và công nghệ",
@@ -851,9 +921,276 @@
     "e) Tăng tổng vốn đầu tư từ 20% trở lên làm thay đổi quy mô dự án đầu tư;",
     "g) Trường hợp khác theo quy định của Chính phủ."
    ]
+  },
+  "TT79.3": {
+   "t": "Điều 3. Hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước",
+   "trich": false,
+   "p": [
+    "1. Hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước bao gồm:",
+    "a) Đơn đề nghị thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư theo Mẫu số 01 ban hành kèm theo Thông tư này;",
+    "b) Bản sao tài liệu chứng minh doanh nghiệp 100% vốn Nhà nước;",
+    "c) Báo cáo thuyết minh thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư gồm các nội dung quy định tại khoản 2 điều này.",
+    "2. Nội dung báo cáo thuyết minh thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư:",
+    "a) Tên khu vực phát triển điện gió ngoài khơi; tên và quy mô công suất dự án điện gió ngoài khơi đề xuất khảo sát; mục tiêu khảo sát và nhu cầu thu thập thông tin, dữ liệu phục vụ phát triển dự án điện gió ngoài khơi;",
+    "b) Vị trí, phạm vi, diện tích khu vực biển đề xuất khảo sát, bao gồm: mô tả khu vực, sơ đồ vị trí, danh mục điểm góc theo Hệ quy chiếu và Hệ tọa độ quốc gia VN-2000;",
+    "c) Nội dung cụ thể các hoạt động khảo sát theo quy định tại khoản 1 Điều 27 Nghị định số 58/2025/NĐ-CP ngày 03 tháng 3 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Điện lực về phát triển điện năng lượng tái tạo, điện năng lượng mới;",
+    "d) Phương pháp khảo sát; sơ bộ nội dung và kế hoạch khảo sát đối với các hoạt động cụ thể; dự kiến số lượng mẫu, vị trí, tần suất, thời gian khảo sát;",
+    "đ) Nguồn lực thực hiện dự kiến, bao gồm: nhân lực, trang thiết bị, phương tiện, công nghệ khảo sát;",
+    "e) Thời gian dự kiến thực hiện khảo sát, bao gồm: tổng thời gian, tiến độ từng giai đoạn, thời gian tương ứng các hoạt động cụ thể;",
+    "g) Nguồn vốn và phương án bố trí vốn để thực hiện khảo sát;",
+    "h) Đánh giá sơ bộ ảnh hưởng của hoạt động khảo sát đến việc bảo đảm quốc phòng, an ninh, bảo vệ môi trường, giao thông hàng hải, nuôi trồng, khai thác thủy sản và các hoạt động khác trên biển;",
+    "i) Biện pháp bảo vệ môi trường, bảo đảm an toàn, phòng ngừa sự cố; hoạt động phối hợp với lực lượng chức năng, cơ quan, đơn vị, tổ chức liên quan và địa phương ven biển;",
+    "k) Phương án quản lý, bảo mật, cung cấp thông tin, dữ liệu, kết quả khảo sát cho cơ quan nhà nước;",
+    "l) Cam kết thực hiện đúng quy định pháp luật, không chiếm giữ khu vực biển;",
+    "m) Các nội dung khác có liên quan.",
+    "3. Trường hợp doanh nghiệp 100% vốn Nhà nước nộp hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi đồng thời với hồ sơ đề nghị giao khu vực biển thì doanh nghiệp 100% vốn Nhà nước chỉ cần nộp các thành phần hồ sơ quy định của điểm a và điểm b khoản 1 điều này cùng với hồ sơ đề nghị giao khu vực biển theo quy định của pháp luật về giao khu vực biển."
+   ]
+  },
+  "TT79.4": {
+   "t": "Điều 4. Trình tự, thủ tục giải quyết hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước",
+   "trich": true,
+   "p": [
+    "1. Việc nộp, tiếp nhận, chuyển hồ sơ:",
+    "a) Doanh nghiệp 100% vốn Nhà nước nộp 01 bộ hồ sơ theo quy định tại Điều 3 Thông tư này đến Bộ Nông nghiệp và Môi trường;",
+    "2. Thẩm tra hồ sơ:",
+    "a) Cục Biển và Hải đảo Việt Nam rà soát, thẩm tra hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước. Thời gian thẩm tra hồ sơ không quá 03 ngày làm việc kể từ ngày hồ sơ được tiếp nhận đầy đủ, hợp lệ;",
+    "c) Sau 15 ngày kể từ khi thông báo, nếu doanh nghiệp 100% vốn Nhà nước không hoàn thành việc hoàn thiện hồ sơ, cán bộ, công chức, viên chức, nhân viên Bộ phận Một cửa thực hiện đóng hồ sơ trên Hệ thống thông tin giải quyết thủ tục hành chính.",
+    "3. Lấy ý kiến về hồ sơ:",
+    "a) Trong thời hạn không quá 07 ngày làm việc kể từ ngày hồ sơ được tiếp nhận đầy đủ, hợp lệ, Cục Biển và Hải đảo Việt Nam tham mưu Bộ Nông nghiệp và Môi trường gửi hồ sơ lấy ý kiến Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao, Bộ Tài chính, Bộ Công Thương, Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh nơi có khu vực biển đề xuất khảo sát và các cơ quan có liên quan;",
+    "b) Trong thời hạn không quá 15 ngày kể từ ngày nhận được văn bản lấy ý kiến của Bộ Nông nghiệp và Môi trường kèm theo đầy đủ hồ sơ theo quy định, cơ quan được lấy ý kiến có ý kiến trả lời bằng văn bản; trường hợp quá thời hạn nêu trên mà không nhận được văn bản trả lời, Bộ Nông nghiệp và Môi trường thực hiện theo quy định tại điểm b khoản 3 Điều 10 Quy chế làm việc của Chính phủ ban hành tại Nghị định số 39/2022/NĐ-CP ngày 18 tháng 6 năm 2022 của Chính phủ;",
+    "c) Trường hợp chưa có ý kiến thống nhất của Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao, Bộ Tài chính, Bộ Công Thương, Bộ Xây dựng về việc giao thực hiện khảo sát dự án điện gió ngoài khơi cho doanh nghiệp 100% vốn Nhà nước; trong thời gian không quá 05 ngày làm việc sau khi kết thúc thời hạn lấy ý kiến, Bộ Nông nghiệp và Môi trường tổ chức họp với cơ quan không có ý kiến thống nhất và cơ quan, tổ chức liên quan để xem xét, quyết định việc giao thực hiện khảo sát dự án điện gió ngoài khơi doanh nghiệp 100% vốn Nhà nước.",
+    "4. Thẩm định, giải quyết hồ sơ:",
+    "a) Trong thời hạn không quá 10 ngày kể từ thời điểm nhận được đầy đủ ý kiến bằng văn bản của các cơ quan liên quan (trong đó có ý kiến thống nhất của Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao, Bộ Tài chính, Bộ Công Thương, Bộ Xây dựng) hoặc trong thời hạn không quá 05 ngày làm việc kể từ thời điểm Bộ Nông nghiệp và Môi trường tổ chức họp với cơ quan không có ý kiến thống nhất, Cục Biển và Hải đảo Việt Nam có trách nhiệm hoàn thành việc thẩm định hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước. Kết quả thẩm định phải được lập thành văn bản;",
+    "c) Trường hợp hồ sơ còn chưa đủ thông tin để giao thực hiện khảo sát dự án điện gió ngoài khơi, Cục Biển và Hải đảo Việt Nam gửi văn bản nêu rõ lý do, nội dung, thông tin cần bổ sung, giải trình đến doanh nghiệp 100% vốn Nhà nước. Doanh nghiệp 100% vốn Nhà nước gửi văn bản cung cấp bổ sung thông tin, giải trình đến Cục Biển và Hải đảo Việt Nam trong thời hạn không quá 30 ngày kể từ ngày Cục Biển và Hải đảo Việt Nam gửi văn bản (thời gian này không tính vào thời hạn giải quyết hồ sơ); sau 30 ngày, nếu doanh nghiệp 100% vốn Nhà nước không hoàn thành việc hoàn thiện hồ sơ, cán bộ, công chức, viên chức, nhân viên Bộ phận Một cửa thực hiện đóng hồ sơ trên Hệ thống thông tin giải quyết thủ tục hành chính. Thời hạn giải quyết được tính lại từ đầu sau khi nhận đủ hồ sơ;",
+    "d) Trường hợp hồ sơ đáp ứng điều kiện để được giao thực hiện khảo sát dự án điện gió ngoài khơi, trong thời hạn không quá 01 ngày làm việc kể từ ngày hoàn thành việc thẩm định hồ sơ, Cục Biển và Hải đảo Việt Nam trình Bộ trưởng Bộ Nông nghiệp và Môi trường xem xét, quyết định việc giao thực hiện khảo sát dự án điện gió ngoài khơi cho doanh nghiệp 100% vốn Nhà nước.",
+    "5. Bộ trưởng Bộ Nông nghiệp và Môi trường xem xét, quyết định ký văn bản giao doanh nghiệp 100% vốn Nhà nước thực hiện khảo sát dự án điện gió ngoài khơi trong thời hạn không quá 03 ngày làm việc kể từ ngày nhận được hồ sơ trình của Cục Biển và Hải đảo Việt Nam.",
+    "8. Trường hợp doanh nghiệp 100% vốn Nhà nước nộp hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi đồng thời với hồ sơ đề nghị giao khu vực biển để thực hiện khảo sát điện gió ngoài khơi, việc xem, giải quyết hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi của doanh nghiệp 100% vốn Nhà nước được thực hiện đồng thời với trình tự, thủ tục giải quyết hồ sơ đề nghị giao khu vực biển."
+   ]
+  },
+  "TT79.5": {
+   "t": "Điều 5. Tổ chức thực hiện",
+   "trich": true,
+   "p": [
+    "2. Doanh nghiệp 100% vốn Nhà nước được giao thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư có trách nhiệm:",
+    "a) Chịu toàn bộ trách nhiệm về các thông tin, tài liệu của hồ sơ đề nghị giao thực hiện khảo sát dự án điện gió ngoài khơi;",
+    "b) Chỉ được tiến hành thực hiện khảo sát dự án điện gió ngoài khơi sau khi được giao khu vực biển theo đúng vị trí, phạm vi, diện tích khu vực biển được giao;",
+    "c) Thực hiện đúng phương pháp, nội dung và kế hoạch khảo sát; số lượng mẫu, vị trí, tần suất, thời gian khảo sát;",
+    "d) Tự chịu trách nhiệm về chất lượng, tiến độ, hiệu quả và an toàn trong quá trình thực hiện khảo sát; bảo đảm quốc phòng, an ninh, trật tự an toàn trên biển; bảo vệ môi trường, phòng ngừa sự cố; bảo đảm an toàn giao thông hàng hải; không gây ảnh hưởng đến nuôi trồng, khai thác thủy sản và các hoạt động khác trên biển;",
+    "đ) Chịu trách nhiệm trước pháp luật, cơ quan nhà nước có thẩm quyền trong việc bố trí, quản lý vốn thực hiện khảo sát dự án điện gió ngoài khơi theo đúng các quy định của pháp luật; bảo đảm sử dụng hiệu quả các nguồn vốn, đúng mục tiêu, bảo toàn và phát triển vốn nhà nước tại doanh nghiệp; không để thất thoát, lãng phí;",
+    "e) Không lợi dụng việc thực hiện khảo sát để chiếm giữ khu vực biển, ảnh hưởng đến các hoạt động hợp pháp khác đang được phép tiến hành trên khu vực biển;",
+    "g) Quản lý, bảo mật thông tin, dữ liệu, kết quả khảo sát; không cung cấp thông tin, dữ liệu, kết quả khảo sát dự án điện gió ngoài khơi trái pháp luật;",
+    "h) Báo cáo hàng năm, báo cáo kết thúc khảo sát và báo cáo đột xuất theo yêu cầu của Bộ Nông nghiệp và Môi trường; giao nộp, cung cấp đầy đủ thông tin, dữ liệu, kết quả khảo sát, sử dụng kết quả khảo sát theo quy định của pháp luật."
+   ]
+  },
+  "TT79.6": {
+   "t": "Điều 6. Hiệu lực thi hành",
+   "trich": true,
+   "p": [
+    "1. Thông tư này có hiệu lực kể từ ngày 15 tháng 02 năm 2026 và hết hiệu lực kể từ ngày 01 tháng 3 năm 2027.",
+    "Trường hợp Luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, nghị định, nghị quyết của Chính phủ, quyết định của Thủ tướng Chính phủ được thông qua hoặc ban hành sau ngày Thông tư này có hiệu lực thi hành có quy định về thẩm quyền, trách nhiệm, trình tự, thủ tục giao doanh nghiệp 100% vốn Nhà nước thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư thì các quy định tương ứng trong Thông tư này hết hiệu lực tại thời điểm các văn bản quy phạm pháp luật đó có hiệu lực."
+   ]
+  },
+  "ND272.5": {
+   "t": "Điều 5. Điều kiện của đơn vị khảo sát dự án điện gió ngoài khơi",
+   "trich": false,
+   "p": [
+    "1. Đơn vị khảo sát áp dụng trong Nghị định này là tổ chức đề nghị giao khu vực biển để khảo sát phục vụ phát triển dự án điện gió ngoài khơi.",
+    "2. Đơn vị khảo sát phải đáp ứng các điều kiện sau:",
+    "a) Có vốn chủ sở hữu tối thiểu là 01 tỷ đồng đối với mỗi MW điện gió ngoài khơi đề nghị giao khu vực biển để khảo sát. Trường hợp đơn vị khảo sát đề nghị giao khu vực biển để khảo sát nhiều dự án điện gió ngoài khơi, vốn chủ sở hữu tối thiểu của đơn vị khảo sát phải đáp ứng tương ứng với tổng số MW của các dự án điện gió ngoài khơi được đề xuất;",
+    "b) Đáp ứng điều kiện và năng lực theo quy định tại các điểm a, b, đ, e khoản 1 Điều 26 của Nghị định số 58/2025/NĐ-CP quy định chi tiết một số điều của Luật Điện lực về phát triển điện năng lượng tái tạo, điện năng lượng mới;",
+    "c) Có cam kết không yêu cầu hoàn trả kinh phí trong mọi trường hợp, trừ trường hợp đơn vị khảo sát là doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ được cấp có thẩm quyền giao nhiệm vụ theo quy định tại điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15.",
+    "3. Tài liệu chứng minh điều kiện năng lực tài chính theo quy định tại điểm a khoản 2 Điều này gồm ít nhất một trong các bản sao tài liệu sau:",
+    "a) Báo cáo tài chính 02 năm gần nhất được kiểm toán của đơn vị khảo sát;",
+    "b) Cam kết hỗ trợ tài chính của công ty mẹ;",
+    "c) Tài liệu khác chứng minh năng lực tài chính của đơn vị khảo sát.",
+    "4. Đơn vị khảo sát nộp tài liệu theo quy định tại khoản 3 Điều này kèm theo hồ sơ đề nghị giao khu vực biển gửi cơ quan tiếp nhận hồ sơ đề nghị giao khu vực biển. Trình tự, thủ tục thẩm định hồ sơ đề nghị giao khu vực biển để khảo sát dự án điện gió ngoài khơi thực hiện theo quy định của pháp luật về tài nguyên, môi trường biển và hải đảo."
+   ]
+  },
+  "ND272.6": {
+   "t": "Điều 6. Xử lý chi phí khảo sát, chi phí lập hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án điện gió ngoài khơi đối với trường hợp cấp có thẩm quyền giao doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ khảo sát",
+   "trich": false,
+   "p": [
+    "1. Chi phí khảo sát và chi phí lập hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án trong trường hợp doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đã thực hiện khảo sát dự án điện gió ngoài khơi theo điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15 để đấu thầu lựa chọn nhà đầu tư phải được kiểm toán trước khi thực hiện theo quy định tại khoản 2 Điều này.",
+    "2. Trường hợp doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đã thực hiện khảo sát dự án điện gió ngoài khơi theo điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15 để đấu thầu lựa chọn nhà đầu tư và lựa chọn được nhà đầu tư trúng thầu thì thực hiện như sau:",
+    "a) Trường hợp doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đã thực hiện khảo sát dự án điện gió ngoài khơi theo điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15 để đấu thầu lựa chọn nhà đầu tư tham gia góp vốn theo quy định tại điểm a khoản 3 Điều 27 của Luật số 61/2024/QH15, các nhà đầu tư tham gia góp vốn đầu tư dự án hoàn trả chi phí khảo sát, chi phí lập hồ sơ chấp thuận chủ trương đầu tư cho doanh nghiệp này theo tỷ lệ góp vốn được quy định trong hồ sơ chấp thuận chủ trương đầu tư trước khi được chấp thuận là nhà đầu tư thực hiện dự án;",
+    "b) Trường hợp doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đã thực hiện khảo sát dự án điện gió ngoài khơi theo điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15 để đấu thầu lựa chọn nhà đầu tư thực hiện theo quy định tại điểm b khoản 3 Điều 27 của Luật số 61/2024/QH15, nhà đầu tư được lựa chọn thực hiện dự án phải hoàn trả toàn bộ chi phí khảo sát, chi phí lập hồ sơ chấp thuận chủ trương đầu tư cho doanh nghiệp này trước khi được chấp thuận là nhà đầu tư thực hiện dự án;",
+    "c) Chi phí hoàn trả của nhà đầu tư trúng thầu thực hiện theo quy định tại điểm a, điểm b khoản này được tính vào doanh thu của doanh nghiệp.",
+    "3. Chi phí khảo sát và chi phí lập hồ sơ chấp thuận chủ trương đầu tư dự án do doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ đã thực hiện khảo sát dự án điện gió ngoài khơi theo điểm a khoản 2 Điều 27 của Luật Điện lực số 61/2024/QH15 để đấu thầu lựa chọn nhà đầu tư được hạch toán vào chi phí sản xuất, kinh doanh của doanh nghiệp này trong các trường hợp theo quy định tại điểm b khoản 1 Điều 10 của Nghị quyết số 253/2025/QH15."
+   ]
+  },
+  "ND272.7": {
+   "t": "Điều 7. Hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án đầu tư kinh doanh điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2025 - 2030, giai đoạn 2031 - 2035",
+   "trich": false,
+   "p": [
+    "1. Hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án đầu tư kinh doanh điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2025 - 2030 thực hiện theo quy định của pháp luật về đầu tư đồng thời phải có các nội dung chủ yếu sau:",
+    "a) Dự kiến diện tích, vị trí khu vực biển sử dụng khảo sát, thời gian thực hiện khảo sát (đối với dự án chưa có kết quả khảo sát thực tế hiện trường) hoặc dự kiến vị trí, tọa độ và diện tích khu vực biển sử dụng để thực hiện dự án đầu tư (đối với dự án đã có kết quả khảo sát thực tế hiện trường);",
+    "b) Số liệu nghiên cứu hoặc số liệu thu thập của khu vực đề xuất thực hiện dự án điện gió ngoài khơi, bao gồm: tốc độ gió, điều kiện địa hình, điều kiện địa chất; sơ bộ điều kiện khí tượng hải văn, điều kiện hải dương học; dự kiến phương án cảng vận chuyển thiết bị dự án điện gió ngoài khơi;",
+    "c) Sơ bộ phương án đấu nối với hệ thống điện;",
+    "d) Đề xuất các mốc tiến độ thực hiện dự án: phê duyệt dự án đầu tư; khởi công xây dựng công trình chính; đưa dự án vào vận hành.",
+    "2. Vị trí, tọa độ, diện tích khu vực biển được giao khảo sát tại hồ sơ chấp thuận chủ trương đầu tư quy định điểm a khoản 1 Điều này (đối với dự án chưa có khảo sát thực tế hiện trường) làm cơ sở để xác định vị trí, tọa độ, diện tích khu vực biển đầu tư dự án trong báo cáo nghiên cứu khả thi đầu tư xây dựng dự án này.",
+    "3. Hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án đầu tư kinh doanh điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2031 - 2035 thực hiện theo quy định của pháp luật về đầu tư đồng thời phải có các nội dung chủ yếu sau:",
+    "a) Dự kiến vị trí, tọa độ và diện tích khu vực biển sử dụng để thực hiện dự án đầu tư;",
+    "b) Số liệu thực tế hiện trường tại khu vực biển được giao để khảo sát điện gió ngoài khơi, bao gồm: tốc độ gió, điều kiện địa hình, điều kiện địa chất; điều kiện khí tượng hải văn, điều kiện hải dương học; dự kiến phương án cảng vận chuyển thiết bị dự án điện gió ngoài khơi;",
+    "c) Các nội dung theo quy định tại điểm c, điểm d khoản 1 Điều này."
+   ]
+  },
+  "ND272.8": {
+   "t": "Điều 8. Điều kiện của doanh nghiệp lập hồ sơ đề nghị chấp thuận chủ trương đầu tư dự án đầu tư kinh doanh điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2025 - 2030, giai đoạn 2031 - 2035",
+   "trich": false,
+   "p": [
+    "1. Doanh nghiệp lập hồ sơ đề nghị chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2025 - 2030, giai đoạn 2031 - 2035 phải đáp ứng các điều kiện sau:",
+    "a) Có vốn chủ sở hữu tham gia dự án điện gió ngoài khơi không thấp hơn 20% tổng vốn đầu tư dự án và có cam kết cho vay của ngân hàng, chi nhánh ngân hàng nước ngoài hoặc tổ chức tín dụng khác đối với phần vốn còn lại của dự án điện gió ngoài khơi đề xuất;",
+    "b) Trường hợp doanh nghiệp là nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài thì phải đáp ứng các điều kiện theo quy định tại các điểm c, d, đ khoản 1 Điều 28 của Nghị định số 58/2025/NĐ-CP và có tỷ lệ vốn góp đầu tư trong dự án tối thiểu là 15%;",
+    "c) Trường hợp doanh nghiệp là doanh nghiệp trong nước không có nhà đầu tư nước ngoài là thành viên hoặc cổ đông, doanh nghiệp phải có tỷ lệ vốn góp đầu tư trong dự án tối thiểu là 5%.",
+    "2. Trường hợp nhà đầu tư lập hồ sơ đề nghị chấp thuận chủ trương đầu tư theo quy định tại khoản 1 Điều này là liên danh của 02 doanh nghiệp trở lên thì điều kiện quy định tại điểm a khoản 1 Điều này được tính bằng tổng năng lực của các doanh nghiệp thành viên trong liên danh."
+   ]
+  },
+  "ND272.10": {
+   "t": "Điều 10. Việc tiếp nhận, giải quyết hồ sơ đề nghị chấp thuận chủ trương đầu tư; việc tiếp nhận, giải quyết hồ sơ đề nghị giao khu vực biển để khảo sát; cơ chế phối hợp giữa cơ quan tiếp nhận hồ sơ đề nghị chấp thuận chủ trương đầu tư và cơ quan tiếp nhận hồ sơ đề nghị giao khu vực biển để khảo sát dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2031 - 2035",
+   "trich": false,
+   "p": [
+    "1. Bộ Nông nghiệp và Môi trường tiếp nhận hồ sơ đề nghị giao khu vực biển để khảo sát dự án điện gió ngoài khơi đối với dự án bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2031 - 2035, thực hiện thẩm định theo quy định của pháp luật về tài nguyên, môi trường biển và hải đảo.",
+    "2. Chủ tịch Ủy ban nhân dân cấp tỉnh nơi có điểm gom công suất dự án điện gió ngoài khơi chỉ tiếp nhận hồ sơ đề nghị chấp thuận chủ trương đầu tư đối với dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2031 - 2035 khi đã có kết quả khảo sát hiện trường tại khu vực biển được giao để khảo sát thực hiện dự án này.",
+    "3. Trình tự, thủ tục chấp thuận chủ trương đầu tư dự án thực hiện theo quy định của pháp luật về đầu tư.",
+    "4. Nội dung thẩm định hồ sơ đề nghị chấp thuận chủ trương đầu tư gồm:",
+    "a) Điều kiện về quốc phòng, an ninh, chủ quyền quốc gia, tài nguyên, môi trường biển và hải đảo, hàng hải, dầu khí và các nội dung theo quy định của pháp luật khác có liên quan (nếu có);",
+    "b) Nội dung thẩm định khác theo quy định của pháp luật về đầu tư.",
+    "5. Việc lựa chọn nhà đầu tư đối với dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2031 - 2035 thực hiện theo quy định của pháp luật về đầu tư, pháp luật về đấu thầu, pháp luật về điện lực và quy định pháp luật khác có liên quan."
+   ]
+  },
+  "ND272.13": {
+   "t": "Điều 13. Điều khoản thi hành",
+   "trich": true,
+   "p": [
+    "1. Nghị định này có hiệu lực thi hành từ ngày 04 tháng 7 năm 2026 đến hết ngày 31 tháng 12 năm 2030.",
+    "2. Một dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực, dự kiến vận hành trong giai đoạn 2025 - 2030, giai đoạn 2031 - 2035 chỉ giao cho 01 đơn vị khảo sát để thực hiện khảo sát điện gió ngoài khơi; trường hợp đề xuất khảo sát dự án điện gió ngoài khơi không thuộc danh mục dự án điện gió ngoài khơi bán điện lên hệ thống điện quốc gia trong quy hoạch phát triển điện lực và dự kiến vận hành trong giai đoạn 2025 - 2030, giai đoạn 2031 - 2035 thì thực hiện theo quy định của pháp luật về giao khu vực biển, pháp luật về tài nguyên, môi trường biển và hải đảo, pháp luật khác có liên quan."
+   ]
+  },
+  "LBVMT.30": {
+   "t": "Điều 30. Đối tượng phải thực hiện đánh giá tác động môi trường",
+   "trich": false,
+   "p": [
+    "1. Đối tượng phải thực hiện đánh giá tác động môi trường bao gồm:",
+    "a) Dự án đầu tư nhóm I quy định tại khoản 3 Điều 28 của Luật này;",
+    "b) Dự án đầu tư nhóm II quy định tại các điểm c, d, đ và e khoản 4 Điều 28 của Luật này.",
+    "2. Đối tượng quy định tại khoản 1 Điều này thuộc dự án đầu tư công khẩn cấp theo quy định của pháp luật về đầu tư công không phải thực hiện đánh giá tác động môi trường."
+   ]
+  },
+  "LBVMT.31": {
+   "t": "Điều 31. Thực hiện đánh giá tác động môi trường",
+   "trich": false,
+   "p": [
+    "1. Đánh giá tác động môi trường do chủ dự án đầu tư tự thực hiện hoặc thông qua đơn vị tư vấn có đủ điều kiện thực hiện. Đánh giá tác động môi trường được thực hiện đồng thời với quá trình lập báo cáo nghiên cứu khả thi hoặc tài liệu tương đương với báo cáo nghiên cứu khả thi của dự án.",
+    "2. Kết quả đánh giá tác động môi trường được thể hiện bằng báo cáo đánh giá tác động môi trường.",
+    "3. Mỗi dự án đầu tư lập một báo cáo đánh giá tác động môi trường."
+   ]
+  },
+  "LBVMT.32": {
+   "t": "Điều 32. Nội dung của báo cáo đánh giá tác động môi trường",
+   "trich": false,
+   "p": [
+    "1. Nội dung chính của báo cáo đánh giá tác động môi trường bao gồm:",
+    "a) Xuất xứ của dự án đầu tư, chủ dự án đầu tư, cơ quan có thẩm quyền phê duyệt dự án đầu tư; căn cứ pháp lý, kỹ thuật; phương pháp đánh giá tác động môi trường và phương pháp khác được sử dụng (nếu có);",
+    "b) Sự phù hợp của dự án đầu tư với Quy hoạch bảo vệ môi trường quốc gia, quy hoạch vùng, quy hoạch tỉnh, quy định của pháp luật về bảo vệ môi trường và quy định khác của pháp luật có liên quan;",
+    "c) Đánh giá việc lựa chọn công nghệ, hạng mục công trình và hoạt động của dự án đầu tư có khả năng tác động xấu đến môi trường;",
+    "d) Điều kiện tự nhiên, kinh tế - xã hội, đa dạng sinh học; đánh giá hiện trạng môi trường; nhận dạng các đối tượng bị tác động, yếu tố nhạy cảm về môi trường nơi thực hiện dự án đầu tư; thuyết minh sự phù hợp của địa điểm lựa chọn thực hiện dự án đầu tư;",
+    "đ) Nhận dạng, đánh giá, dự báo các tác động môi trường chính, chất thải phát sinh theo các giai đoạn của dự án đầu tư đến môi trường; quy mô, tính chất của chất thải; tác động đến đa dạng sinh học, di sản thiên nhiên, di tích lịch sử - văn hóa và yếu tố nhạy cảm khác; tác động do giải phóng mặt bằng, di dân, tái định cư (nếu có); nhận dạng, đánh giá sự cố môi trường có thể xảy ra của dự án đầu tư;",
+    "e) Công trình, biện pháp thu gom, lưu giữ, xử lý chất thải;",
+    "g) Biện pháp giảm thiểu tác động tiêu cực khác của dự án đầu tư đến môi trường; phương án cải tạo, phục hồi môi trường (nếu có); phương án bồi hoàn đa dạng sinh học (nếu có); phương án phòng ngừa, ứng phó sự cố môi trường;",
+    "h) Chương trình quản lý và giám sát môi trường;",
+    "i) Kết quả tham vấn;",
+    "k) Kết luận, kiến nghị và cam kết của chủ dự án đầu tư.",
+    "2. Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết Điều này."
+   ]
+  },
+  "LBVMT.34": {
+   "t": "Điều 34. Thẩm định báo cáo đánh giá tác động môi trường",
+   "trich": true,
+   "p": [
+    "1. Hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bao gồm:",
+    "a) Văn bản đề nghị thẩm định báo cáo đánh giá tác động môi trường;",
+    "b) Báo cáo đánh giá tác động môi trường;",
+    "c) Báo cáo nghiên cứu khả thi hoặc tài liệu tương đương với báo cáo nghiên cứu khả thi của dự án đầu tư.",
+    "2. Đối với dự án đầu tư xây dựng thuộc đối tượng phải được cơ quan chuyên môn về xây dựng thẩm định báo cáo nghiên cứu khả thi theo quy định của pháp luật về xây dựng, chủ dự án đầu tư được trình đồng thời hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường với hồ sơ đề nghị thẩm định báo cáo nghiên cứu khả thi; thời điểm trình do chủ dự án đầu tư quyết định nhưng phải bảo đảm trước khi có kết luận thẩm định báo cáo nghiên cứu khả thi.",
+    "6. Thời hạn thẩm định báo cáo đánh giá tác động môi trường được tính từ ngày nhận được đầy đủ hồ sơ hợp lệ và được quy định như sau:",
+    "a) Không quá 45 ngày đối với dự án đầu tư nhóm I quy định tại khoản 3 Điều 28 của Luật này;",
+    "b) Không quá 30 ngày đối với dự án đầu tư nhóm II quy định tại các điểm c, d, đ và e khoản 4 Điều 28 của Luật này;",
+    "c) Trong thời hạn quy định tại điểm a và điểm b khoản này, cơ quan thẩm định có trách nhiệm thông báo bằng văn bản cho chủ dự án đầu tư về kết quả thẩm định. Thời gian chủ dự án đầu tư chỉnh sửa, bổ sung báo cáo đánh giá tác động môi trường theo yêu cầu của cơ quan thẩm định và thời gian xem xét, ra quyết định phê duyệt quy định tại khoản 9 Điều này không tính vào thời hạn thẩm định;",
+    "d) Thời hạn thẩm định quy định tại điểm a và điểm b khoản này có thể được kéo dài theo quyết định của Thủ tướng Chính phủ.",
+    "7. Nội dung thẩm định báo cáo đánh giá tác động môi trường bao gồm:",
+    "a) Sự phù hợp với Quy hoạch bảo vệ môi trường quốc gia, quy hoạch vùng, quy hoạch tỉnh, quy định của pháp luật về bảo vệ môi trường;",
+    "b) Sự phù hợp của phương pháp đánh giá tác động môi trường và phương pháp khác được sử dụng (nếu có);",
+    "c) Sự phù hợp về việc nhận dạng, xác định hạng mục công trình và hoạt động của dự án đầu tư có khả năng tác động xấu đến môi trường;",
+    "d) Sự phù hợp của kết quả đánh giá hiện trạng môi trường, đa dạng sinh học; nhận dạng đối tượng bị tác động, yếu tố nhạy cảm về môi trường nơi thực hiện dự án đầu tư;",
+    "đ) Sự phù hợp của kết quả nhận dạng, dự báo các tác động chính, chất thải phát sinh từ dự án đầu tư đến môi trường; dự báo sự cố môi trường;",
+    "e) Sự phù hợp, tính khả thi của các công trình, biện pháp bảo vệ môi trường; phương án cải tạo, phục hồi môi trường (nếu có); phương án bồi hoàn đa dạng sinh học (nếu có); phương án phòng ngừa, ứng phó sự cố môi trường của dự án đầu tư;",
+    "g) Sự phù hợp của chương trình quản lý và giám sát môi trường; tính đầy đủ, khả thi đối với các cam kết bảo vệ môi trường của chủ dự án đầu tư.",
+    "9. Trong thời hạn 20 ngày kể từ ngày nhận được báo cáo đánh giá tác động môi trường đã được chỉnh sửa, bổ sung theo yêu cầu (nếu có) của cơ quan thẩm định, người đứng đầu cơ quan thẩm định có trách nhiệm ra quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường; trường hợp không phê duyệt thì phải trả lời bằng văn bản cho chủ dự án đầu tư và nêu rõ lý do."
+   ]
+  },
+  "LBVMT.39": {
+   "t": "Điều 39. Đối tượng phải có giấy phép môi trường",
+   "trich": false,
+   "p": [
+    "1. Dự án đầu tư nhóm I, nhóm II và nhóm III có phát sinh nước thải, bụi, khí thải xả ra môi trường phải được xử lý hoặc phát sinh chất thải nguy hại phải được quản lý theo quy định về quản lý chất thải khi đi vào vận hành chính thức.",
+    "2. Dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp hoạt động trước ngày Luật này có hiệu lực thi hành có tiêu chí về môi trường như đối tượng quy định tại khoản 1 Điều này.",
+    "3. Đối tượng quy định tại khoản 1 Điều này thuộc trường hợp dự án đầu tư công khẩn cấp theo quy định của pháp luật về đầu tư công được miễn giấy phép môi trường."
+   ]
+  },
+  "LBVMT.43": {
+   "t": "Điều 43. Hồ sơ, trình tự, thủ tục cấp giấy phép môi trường",
+   "trich": true,
+   "p": [
+    "1. Hồ sơ đề nghị cấp giấy phép môi trường bao gồm:",
+    "a) Văn bản đề nghị cấp giấy phép môi trường;",
+    "b) Báo cáo đề xuất cấp giấy phép môi trường;",
+    "c) Tài liệu pháp lý và kỹ thuật khác của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp.",
+    "4. Thời hạn cấp giấy phép môi trường được tính từ ngày nhận được đầy đủ hồ sơ hợp lệ và được quy định như sau:",
+    "a) Không quá 45 ngày đối với giấy phép môi trường thuộc thẩm quyền cấp giấy phép môi trường của Bộ Tài nguyên và Môi trường, Bộ Quốc phòng, Bộ Công an;",
+    "b) Không quá 30 ngày đối với giấy phép môi trường thuộc thẩm quyền cấp giấy phép môi trường của Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện;",
+    "c) Cơ quan có thẩm quyền cấp giấy phép môi trường có thể quy định thời hạn cấp giấy phép môi trường ngắn hơn so với thời hạn quy định tại điểm a và điểm b khoản này phù hợp với loại hình, quy mô, tính chất của dự án đầu tư, cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp."
+   ]
+  },
+  "LXD.23": {
+   "t": "Điều 23. Lập dự án đầu tư xây dựng",
+   "trich": true,
+   "p": [
+    "1. Chủ đầu tư hoặc cơ quan, tổ chức được giao nhiệm vụ chuẩn bị dự án phải lập Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật làm cơ sở trình thẩm định, phê duyệt dự án, trừ trường hợp quy định tại khoản 3 Điều này.",
+    "5. Việc lập, thẩm định Báo cáo nghiên cứu tiền khả thi, Báo cáo đề xuất chủ trương đầu tư, Đề xuất dự án để quyết định hoặc chấp thuận chủ trương đầu tư thực hiện theo quy định của pháp luật về đầu tư công, pháp luật về đầu tư theo phương thức đối tác công tư, pháp luật về đầu tư và quy định khác của pháp luật có liên quan."
+   ]
+  },
+  "LXD.24": {
+   "t": "Điều 24. Báo cáo nghiên cứu khả thi",
+   "trich": false,
+   "p": [
+    "1. Nội dung Báo cáo nghiên cứu khả thi bao gồm phần thuyết minh và thiết kế xây dựng.",
+    "2. Phần thuyết minh bao gồm các nội dung chủ yếu sau đây:",
+    "a) Sự cần thiết, mục tiêu đầu tư xây dựng, địa điểm xây dựng và diện tích sử dụng đất, quy mô công suất;",
+    "b) Các yếu tố bảo đảm tính khả thi, hiệu quả, đáp ứng mục tiêu, tính chất của dự án;",
+    "c) Tổng mức đầu tư, nguồn vốn đầu tư và hình thức đầu tư;",
+    "d) Đánh giá tác động của dự án liên quan đến việc thu hồi đất, giải phóng mặt bằng, tái định cư (nếu có); an toàn trong xây dựng; phòng cháy và chữa cháy; bảo vệ môi trường và các nội dung cần thiết khác;",
+    "đ) Chủ đầu tư và hình thức quản lý dự án, thời gian thực hiện dự án; dự kiến phân kỳ đầu tư, phân chia dự án thành phần (nếu có).",
+    "3. Thiết kế xây dựng tại Báo cáo nghiên cứu khả thi là thiết kế cơ sở, trừ trường hợp quy định tại khoản 4 Điều này.",
+    "4. Theo yêu cầu của dự án, người quyết định đầu tư được quyết định sử dụng thiết kế FEED hoặc thiết kế kỹ thuật thay thế cho thiết kế cơ sở tại Báo cáo nghiên cứu khả thi."
+   ]
+  },
+  "LXD.43": {
+   "t": "Điều 43. Quy định chung về cấp giấy phép xây dựng",
+   "trich": true,
+   "p": [
+    "2. Trước khi khởi công xây dựng công trình, chủ đầu tư phải có giấy phép xây dựng trừ các trường hợp sau đây:",
+    "d) Công trình trên biển thuộc dự án đầu tư xây dựng ngoài khơi đã được cấp có thẩm quyền giao khu vực biển để thực hiện dự án; cảng hàng không, công trình tại cảng hàng không, công trình bảo đảm hoạt động bay ngoài cảng hàng không;",
+    "3. Trước khi khởi công xây dựng, chủ đầu tư xây dựng công trình quy định tại các điểm a, b, c, d, đ, e, g và h khoản 2 Điều này phải thực hiện gửi thông báo khởi công xây dựng (trừ công trình bí mật nhà nước, công trình xây dựng khẩn cấp, cấp bách, công trình xây dựng tạm quy định tại điểm a khoản 2 Điều này, công trình nhà ở riêng lẻ của hộ gia đình, cá nhân) đến cơ quan quản lý nhà nước về xây dựng có thẩm quyền tại địa phương nơi công trình được xây dựng theo phân cấp của Ủy ban nhân dân cấp tỉnh để quản lý, cụ thể như sau:",
+    "a) Gửi thông báo khởi công xây dựng đối với công trình quy định tại điểm b và điểm c khoản 2 Điều này;",
+    "b) Gửi thông báo khởi công xây dựng kèm theo hồ sơ tương ứng với hồ sơ đề nghị cấp giấy phép xây dựng theo quy định (không bao gồm Đơn đề nghị cấp giấy phép xây dựng) đối với công trình quy định tại các điểm a, d, đ, e, g và h khoản 2 Điều này."
+   ]
   }
  },
  "dkNguon": {
+  "TT79": "Thông tư 79/2025/TT-BNNMT – tệp 2025.12.31_79_2025_TT-BNNMT.docx",
+  "ND272": "Nghị định 272/2026/NĐ-CP – tệp 2026.07.04_272-2026_NĐ-CP.pdf (bản quét; nhận dạng chữ OCR, đã đối chiếu ảnh gốc các Điều 5, 8, 13). Khi trích dẫn chính thức, đối chiếu bản gốc",
+  "LBVMT": "Luật Bảo vệ môi trường số 72/2020/QH14 (văn bản gốc, chưa hợp nhất các luật sửa đổi) – tệp 2020.11.17_72_2020_QH14_Luật BVMT.docx",
+  "LXD": "Luật Xây dựng số 135/2025/QH15 – tệp 2025.12.10_135_2025_QH15_Luật XD.docx",
   "LDL": "Luật số 61/2024/QH15 (Công báo số 1531+1532 ngày 30/12/2024) – tệp 2024.11.30_61-2024-QH15_Luật điện lực.pdf",
   "ND58": "Nghị định 58/2025/NĐ-CP – tệp 2025.03.03_NĐ 58_2025_ND-CP.docx (bản gốc, chưa cập nhật sửa đổi của NĐ 243/2026)",
   "NQ253": "Nghị quyết 253/2025/QH15 – tệp 2025.12.11_NQ 253-2025-QH15.docx",
@@ -1613,11 +1950,11 @@
      "cc": [
       {
        "vb": "TT79",
-       "d": null,
-       "k": ""
+       "d": 6,
+       "k": "k1"
       }
      ],
-     "note": "Cần văn bản thay thế TT 79 <CẦN_XÁC_MINH>"
+     "note": "TT 79 Điều 6: hết hiệu lực từ 01/3/2027; văn bản thay thế <CẦN_XÁC_MINH>"
     },
     {
      "ten": "Kết thúc thực địa trong thời hạn giao KVB (36 tháng)",
@@ -1681,7 +2018,7 @@
    "buoc": 1,
    "ten": "Giao thực hiện khảo sát và giao khu vực biển để khảo sát",
    "cq": "Bộ Nông nghiệp và Môi trường (Cục Biển và Hải đảo Việt Nam)",
-   "tg": "Thẩm tra ≤3 ngày làm việc; lấy ý kiến các Bộ, UBND tỉnh; quyết định ≤3 ngày làm việc sau khi trình",
+   "tg": "Thẩm tra ≤03 ngày làm việc; gửi lấy ý kiến ≤07 ngày làm việc, cơ quan trả lời ≤15 ngày; thẩm định ≤10 ngày; trình ≤01 ngày làm việc; Bộ trưởng quyết định ≤03 ngày làm việc (TT 79 Điều 4)",
    "cc": [
     {
      "vb": "LDL",
@@ -1700,7 +2037,22 @@
     },
     {
      "vb": "TT79",
-     "d": 2,
+     "d": 3,
+     "k": ""
+    },
+    {
+     "vb": "TT79",
+     "d": 4,
+     "k": ""
+    },
+    {
+     "vb": "ND272",
+     "d": 13,
+     "k": "k2"
+    },
+    {
+     "vb": "ND272",
+     "d": 5,
      "k": ""
     },
     {
@@ -1854,6 +2206,11 @@
     },
     {
      "vb": "ND272",
+     "d": 7,
+     "k": "k3"
+    },
+    {
+     "vb": "ND272",
      "d": 8,
      "k": ""
     },
@@ -1861,6 +2218,11 @@
      "vb": "ND272",
      "d": 10,
      "k": "k2–k4"
+    },
+    {
+     "vb": "ND272",
+     "d": 6,
+     "k": ""
     }
    ],
    "bm": [
@@ -1895,6 +2257,11 @@
      "vb": "ND272",
      "d": 10,
      "k": "k5"
+    },
+    {
+     "vb": "ND272",
+     "d": 8,
+     "k": ""
     },
     {
      "vb": "ND274",
@@ -1944,8 +2311,13 @@
     },
     {
      "vb": "LBVMT",
-     "d": 34,
+     "d": 31,
      "k": ""
+    },
+    {
+     "vb": "LBVMT",
+     "d": 34,
+     "k": "k1, k2, k6"
     },
     {
      "vb": "ND58",
@@ -1989,8 +2361,13 @@
     },
     {
      "vb": "LXD",
-     "d": null,
+     "d": 24,
      "k": ""
+    },
+    {
+     "vb": "LXD",
+     "d": 43,
+     "k": "k2 điểm d, k3"
     }
    ],
    "bm": [
@@ -2014,6 +2391,11 @@
      "vb": "LBVMT",
      "d": 39,
      "k": ""
+    },
+    {
+     "vb": "LBVMT",
+     "d": 43,
+     "k": "k1, k4"
     },
     {
      "vb": "ND61",
@@ -2122,7 +2504,9 @@
   "Văn bản thay thế TT 79/2025/TT-BNNMT sau 01/3/2027 (áp dụng cho Khung chung)",
   "Mẫu văn bản đề nghị chấp thuận CTĐT theo Luật Đầu tư 2025 và hình thức lựa chọn nhà đầu tư áp dụng",
   "Khung giá phát điện ĐGNK hiện hành; ngưỡng IRR, NPV, DSCR nội bộ cho GATE 3, GATE 5",
-  "Thẩm quyền phê duyệt từng GATE theo Điều lệ, quy chế phân cấp PVEP và Petrovietnam"
+  "Thẩm quyền phê duyệt từng GATE theo Điều lệ, quy chế phân cấp PVEP và Petrovietnam",
+  "Biểu mẫu hồ sơ ĐTM (văn bản hướng dẫn Luật BVMT) và mẫu hồ sơ giấy phép hoạt động điện lực (NĐ 61/2025)",
+  "Sổ rủi ro R-SEA-02 dẫn NĐ 272 Điều 9 khoản 2 (giao thêm khu vực biển); Điều 9 áp dụng dự án vận hành 2025–2030, cần rà soát khi áp dụng cho NTB1 (2031–2035)"
  ],
  "gates": [
   {

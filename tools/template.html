@@ -331,6 +331,7 @@ button.law{font-family:inherit;cursor:pointer}
 .fm .fa{display:flex;gap:6px;flex-wrap:wrap;padding-left:20px}
 .fm .fa a,.fm .fa button{font-size:13px;font-weight:600;padding:5px 11px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--b);text-decoration:none;display:inline-flex;align-items:center;gap:5px}
 .fm .fa button.dl{background:var(--g-br);border-color:var(--g-br);color:#fff}
+.fm .fa button[data-mau]{background:var(--b);border-color:var(--b)}
 .fm details{padding-left:20px}
 .fm details summary{font-size:13.5px;font-weight:600;color:var(--g);cursor:pointer;list-style:none}
 .fm details summary::-webkit-details-marker{display:none}
@@ -405,7 +406,7 @@ function later(f,ms){return setTimeout(f,ms||40);}
 function countUp(el,to){if(RM){el.textContent=to;return;}var t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
 var EXT='<svg viewBox="0 0 12 12"><path d="M4 2h6v6M10 2L3 9" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>';
 var DK=DATA.dieuKhoan||{}, DKN=DATA.dkNguon||{};
-var NOTXT={LBVMT:"Tệp Luật Bảo vệ môi trường trong bộ tài liệu dự án là bản quét, chưa trích được nguyên văn.",ND272:"Bộ tài liệu dự án chỉ có bản quét/OCR của NĐ 272/2026 <CẦN_XÁC_MINH>; chưa trích nguyên văn.",TT79:"Bộ tài liệu dự án chưa có toàn văn TT 79/2025.",ND11:"Bộ tài liệu dự án chưa có toàn văn NĐ 11/2021 và phụ lục biểu mẫu.",QD138:"Bản quyết định lưu tại Ban PTKD (tệp PDF trong bộ tài liệu dự án)."};
+var NOTXT={ND11:"Bộ tài liệu dự án chưa có toàn văn NĐ 11/2021 và phụ lục biểu mẫu.",QD138:"Bản quyết định lưu tại Ban PTKD (tệp PDF trong bộ tài liệu dự án)."};
 function lawKey(r){return r.vb+"."+(r.d||"");}
 function law(r){var d=VB[r.vb];if(!d)return"";var lab=SHORT[r.vb]+(r.d?" – Điều "+r.d:"")+(r.k?" "+r.k:"");var has=!!DK[lawKey(r)];
   return'<button type="button" class="law'+(has?"":" nt")+'" data-law="'+esc(r.vb+"|"+(r.d||"")+"|"+(r.k||""))+'" title="'+esc(d.ten)+(has?" – xem nguyên văn điều khoản":" – thông tin văn bản")+'"><span class="dk"></span>'+esc(lab)+'</button>';}
@@ -431,11 +432,14 @@ function form(k){var f=BM[k];if(!f)return"";var d=f.vb&&VB[f.vb],u=d?docUrl(d,f.
  var h='<div class="fm '+f.tt+'"><div class="fh"><i></i><span><b>'+esc(f.ten)+'</b><small>'+esc(BMT[f.tt])+' · '+tx(f.ghi)+'</small></span></div>';
  if(ds.length)h+='<details><summary>Khung hồ sơ ('+ds.length+' mục)</summary><ol>'+ds.map(function(x){var p=x[1]?x[1].split("."):null;return'<li>'+tx(x[0])+(p?' '+law({vb:p[0],d:+p[1]}):'')+'</li>';}).join("")+'</ol><div class="kl">'+esc(KLT[f.kl]||"")+'</div></details>';
  var acts=[];
- if(ds.length)acts.push('<button type="button" class="dl" data-dl="'+k+'">⬇ Tải khung (.doc)</button>');
+ if(f.mau)acts.push('<button type="button" class="dl" data-mau="'+k+'">⬇ Tải mẫu chính thức (.doc)</button>');
+ if(ds.length)acts.push('<button type="button" class="'+(f.mau?'':'dl')+'" data-dl="'+k+'">⬇ Tải khung hồ sơ (.doc)</button>');
  if(f.kl==="mau"&&f.tt==="co"&&u)acts.push('<a href="'+esc(u)+'" target="_blank" rel="noopener">Mở văn bản gốc để tải mẫu ↗</a>');
  else if(u)acts.push('<a href="'+esc(u)+'" target="_blank" rel="noopener">Văn bản căn cứ ↗</a>');
  if(acts.length)h+='<div class="fa">'+acts.join("")+'</div>';
  return h+'</div>';}
+function saveDoc(name,title,body){var html='<html><head><meta charset="utf-8"><title>'+esc(title)+'</title><style>body{font-family:"Times New Roman";font-size:13pt}table{border-collapse:collapse;width:100%}td,th{border:1px solid #000;padding:4pt 6pt;vertical-align:top}th{background:#E9E6F7}</style></head><body>'+body+'</body></html>';var b=new Blob(["\ufeff"+html],{type:"application/msword"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},800);}
+function dlMau(k){var f=BM[k];if(!f||!f.mau)return;saveDoc("Mau_01_"+k+".doc",f.mau.ten,f.mau.html+'<p style="font-size:10pt;color:#555"><i>Nguồn: '+esc(f.mau.nguon)+'. Xuất từ Dashboard Master Plan ĐGNK – PVEP '+esc(DATA.meta.phienBan)+'; đối chiếu văn bản gốc trước khi nộp.</i></p>');}
 function dlForm(k){var f=BM[k];if(!f)return;var d=f.vb&&VB[f.vb];
  var rows=(f.ds||[]).map(function(x,i){var p=x[1]?x[1].split("."):null;var cc=p?(SHORT[p[0]]+" – Điều "+p[1]):"";return'<tr><td style="text-align:center">'+(i+1)+'</td><td>'+esc(x[0])+'</td><td>'+esc(cc)+'</td><td></td><td></td></tr>';}).join("");
  var html='<html><head><meta charset="utf-8"><title>'+esc(f.ten)+'</title><style>body{font-family:"Times New Roman";font-size:13pt}table{border-collapse:collapse;width:100%}td,th{border:1px solid #000;padding:4pt 6pt;vertical-align:top}th{background:#E9E6F7}</style></head><body>'+
@@ -446,7 +450,7 @@ function dlForm(k){var f=BM[k];if(!f)return;var d=f.vb&&VB[f.vb];
   '<p style="font-size:11pt"><i>Xuất từ Dashboard Master Plan ĐGNK – PVEP, phiên bản '+esc(DATA.meta.phienBan)+'. Kiểm tra lại văn bản pháp luật hiện hành trước khi sử dụng.</i></p></body></html>';
  var b=new Blob(["﻿"+html],{type:"application/msword"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="Khung_ho_so_"+k+".doc";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},800);}
 document.addEventListener("click",function(e){var l=e.target.closest("[data-law]");if(l){e.preventDefault();var p=l.getAttribute("data-law").split("|");openLaw(p[0],p[1]?+p[1]:null,p[2]);return;}
- var dl=e.target.closest("[data-dl]");if(dl){dlForm(dl.getAttribute("data-dl"));return;}
+ var dl=e.target.closest("[data-dl]");if(dl){dlForm(dl.getAttribute("data-dl"));return;}var mu=e.target.closest("[data-mau]");if(mu){dlMau(mu.getAttribute("data-mau"));return;}
  if(e.target.closest("[data-x]")||e.target.classList.contains("bd"))closeLaw();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLaw();});
 function fmLegend(){return'<div class="legend"><span><i style="background:var(--ok)"></i>Có mẫu quy định</span><span><i style="background:var(--amber)"></i>Có thành phần hồ sơ theo quy định, cần xác minh số mẫu</span><span><i style="background:var(--muted)"></i>Không có mẫu quy định – dùng khung gợi ý</span><span><i style="background:var(--b)"></i>Đã có văn bản</span></div>';}
@@ -732,7 +736,7 @@ function vLibrary(){
  DATA.thuTuc.forEach(function(t){t.cc.forEach(add);});Object.keys(DATA.baselines).forEach(function(k){DATA.baselines[k].rangBuoc.forEach(function(r){r.cc.forEach(add);});});
  Object.keys(BM).forEach(function(k){if(BM[k].vb)add({vb:BM[k].vb,d:BM[k].d});});
  var h=head("Tra cứu","Văn bản pháp luật và biểu mẫu","Bấm vào nhãn điều khoản (chấm xanh) để đọc nguyên văn điều đó ngay trong dashboard, khoản được dẫn chiếu tô vàng; nút “Mở văn bản gốc” chuyển tới văn bản trên Thư viện Pháp luật hoặc nguồn chính thức. Nhãn chấm xám: bộ tài liệu chưa có bản chữ của điều khoản, chỉ có liên kết văn bản.");
- h+='<div class="card"><h2>Tìm trong điều khoản trích dẫn</h2><div class="sub">'+Object.keys(DK).length+' điều trích nguyên văn từ Luật Điện lực 2024, NĐ 58/2025, NQ 253/2025, Luật Đầu tư 2025.</div><input class="dks" id="dkq" type="search" placeholder="Nhập từ khóa, ví dụ: 60 ngày, điểm gom, 20 ha" aria-label="Tìm trong điều khoản"><div id="dkr"></div></div>';
+ h+='<div class="card"><h2>Tìm trong điều khoản trích dẫn</h2><div class="sub">'+Object.keys(DK).length+' điều trích nguyên văn từ: '+Object.keys(DKN).map(function(v){return SHORT[v]||v;}).join(", ")+'.</div><input class="dks" id="dkq" type="search" placeholder="Nhập từ khóa, ví dụ: 60 ngày, điểm gom, 20 ha" aria-label="Tìm trong điều khoản"><div id="dkr"></div></div>';
  h+='<div class="grid g2"><div class="card"><h2>Văn bản pháp luật</h2>';
  ["Luật","Nghị quyết","Nghị định","Thông tư","Quy hoạch","Văn bản cá biệt","Văn bản nội bộ"].forEach(function(g){var ks=Object.keys(VB).filter(function(k){return VB[k].nhom===g;});if(!ks.length)return;
   h+='<div class="h3">'+esc(g)+'</div>'+ks.map(function(k){var d=VB[k],ds=used[k]?Object.keys(used[k]).filter(function(x){return x!=="0";}).map(Number).sort(function(a,b){return a-b;}):[];
